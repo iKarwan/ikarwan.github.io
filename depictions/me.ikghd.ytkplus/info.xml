@@ -1,7 +1,7 @@
 <package>
    <id>me.ikghd.ytkplus</id>
     <name>YTKillerPlus</name>
-    <version>6.8.4</version>
+    <version>6.9</version>
     <compatibility>
         <firmware>
             <miniOS>15.1</miniOS>
@@ -22,15 +22,15 @@
     </jailed>
 
     <version2>
-      <version2>6.8.4</version2>
+      <version2>6.9</version2>
     </version2>
 
     <appcomp>
-      <appcomp> v21.10.2 - v21.46</appcomp>
+      <appcomp> v21.10.2 - v21.47</appcomp>
     </appcomp>
 
     <date>
-      <date>Nov 19, 2026</date>
+      <date>Dec 04, 2026</date>
     </date>
 
     <price>
@@ -39,16 +39,39 @@
 
     <changelog>
 
-      <change>· Add enable default YT premium queue, play next in queue &amp; play last in queue</change>
-      <change>· Improve tabbar lequid glass</change>
-      <change>· Improve shorts auto advance and default FS</change>
       <change>·</change>
-      <change>· Add YT default Shorts Clear Screen mode</change>
-      <change>· Fix auto-advance to next Short</change>
-      <change>· Enable YTKPlus tab reordering and deletion</change>
-      <change>· Other improvements</change>
+      <change>· New</change>
+      <change>·</change>
+      <change>· Add Subscriptions tab to the tab bar (enabled by default). Reorder or remove it in Tab Bar Settings.</change>
+      <change>· Add a download queue with pause, resume, retry, and automatic recovery after app relaunch. A new tab appears while downloads are active.</change>
+      <change>· Add the option to select individual or all photos from a post to save.</change>
+      <change>· Add profile picture saving (long-press a profile photo to save it).</change>
+      <change>· Add a toggle to enable or disable Picture-in-Picture (PiP).</change>
+      <change>· Add playback resume for audio and video, picking up where you left off.</change>
+      <change>· Add app icon customization for jailbroken and sideloaded devices running iOS 18 or earlier.</change>
 
-      <change>· Updated iPA to newer YouTube v21.46</change>
+      <change>·</change>
+      <change>· Improvements</change>
+      <change>·</change>
+      <change>· Improve ad blocking.</change>
+      <change>· Improve feed scrolling performance.</change>
+      <change>· Improve suggestion removal.</change>
+      <change>· Improve Shorts removal across the app when enabled.</change>
+      <change>· Improve Shorts fullscreen mode.</change>
+      <change>· Improve SponsorBlock automatic segment skipping.</change>
+      <change>· Improve audio selection when downloading or playing regular videos and Shorts.</change>
+      <change>· Improve video player swipe gestures.</change>
+      <change>· Improve RTL support in both video and audio players.</change>
+
+      <change>·</change>
+      <change>· Fixes</change>
+      <change>·</change>
+      <change>· Fix background playback issues in audio and video players.</change>
+      <change>· Fix extra tab bar background colors, including dark backgrounds for icon-free tabs in the new YouTube style.</change>
+      <change>· Fix coloring issues on iOS 18 and earlier.</change>
+      <change>·</change>
+
+      <change>· Updated iPA to newer YouTube v21.47</change>
     </changelog>
 
 
@@ -148,6 +171,12 @@
       </screenshot>
       <screenshot>
           <image>13.PNG</image>
+      </screenshot>
+      <screenshot>
+          <image>14.PNG</image>
+      </screenshot>
+      <screenshot>
+          <image>15.PNG</image>
       </screenshot>
     </screenshots>
 

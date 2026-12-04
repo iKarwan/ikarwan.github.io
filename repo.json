@@ -9,10 +9,10 @@
   "tintColor": "FC9530",
   "news": [
     {
-      "title": "YTKillerPlus 6.8 Released!",
-      "identifier": "ytkplus-6-8",
-      "caption": "YouTube 21.45 is here! Enjoy new features, Liquid Glass tabs, Queue, and many more.",
-      "date": "2026-11-12",
+      "title": "YTKillerPlus 6.9 Released!",
+      "identifier": "ytkplus-6-9",
+      "caption": "YouTube 21.47 is here! Enjoy new features, Liquid Glass tabs, Queue Downloads, and many more.",
+      "date": "2026-12-04",
       "tintColor": "FA2942",
       "imageURL": "https://ikghd.site/assets/ytkplus.png",
       "notify": true,
@@ -30,23 +30,23 @@
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "iKarwan",
       "subtitle": "A whole new YouTube experience!",
-      "version": "21.46.3",
+      "version": "21.47.6",
       "versions": [
         {
-          "version": "21.46.3",
-          "date": "2026-11-19",
-          "localizedDescription": "• Add enable default YT premium queue, play next in queue & play last in queue\n- Improve tabbar lequid glass\n- Improve shorts auto advance and default FS\n- Other improvements\n- Update IPA to YouTube v21.46",
-          "downloadURL": "https://ikghd.site/ipa/YouTube_21.46_YTKillerPlus_6.8.ipa",
-          "size": 147086932,
+          "version": "21.47.6",
+          "date": "2026-12-04",
+          "localizedDescription": "• **New**\n- Add Subscriptions tab to the tab bar (enabled by default), with options to reorder or remove it in Tab Bar Settings.\n- Add a download queue with pause, resume, retry, and automatic recovery after app relaunch. A new tab appears while downloads are active.\n- Add the option to select individual or all photos from a post to save.\n- Add profile picture saving (long-press a profile photo to save it).\n- Add a toggle to enable or disable Picture-in-Picture (PiP).\n- Add playback resume for audio and video, picking up where you left off.\n- Add app icon customization for jailbroken and sideloaded devices running iOS 18 or earlier.\n\n- **Improvements**\n- Improve ad blocking.\n- Improve feed scrolling performance.\n- Improve suggestion removal.\n- Improve Shorts removal across the app when enabled.\n- Improve Shorts fullscreen mode.\n- Improve SponsorBlock automatic segment skipping.\n- Improve audio selection when downloading or playing regular videos and Shorts.\n- Improve video player swipe gestures.\n- Improve RTL support in both video and audio players.\n- Improve Liquid Glass support in the tab bar.\n- Improve Shorts auto-advance and default fullscreen behavior.\n- Enable YouTube Premium queue by default, with Play Next and Play Last options.\n- Include various other improvements and optimizations.\n\n- **Fixes**\n- Fix background playback issues in audio and video players.\n- Fix extra tab bar background colors, including dark backgrounds for icon-free tabs in the new YouTube style.\n- Fix coloring issues on iOS 18 and earlier.\n\n- Update IPA to YouTube v21.47",
+          "downloadURL": "https://ikghd.site/ipa/YouTube_21.47_YTKillerPlus_6.9.ipa",
+          "size": 148318075,
           "minOSVersion": "17.0"
         }
       ],
-      "versionDate": "2026-11-19",
-      "downloadURL": "https://ikghd.site/ipa/YouTube_21.46_YTKillerPlus_6.8.ipa",
+      "versionDate": "2026-12-04",
+      "downloadURL": "https://ikghd.site/ipa/YouTube_21.47_YTKillerPlus_6.9.ipa",
       "localizedDescription": "• Download videos, audio, Shorts, and post images.\r\n• Enjoy full-speed 🚀 downloads with a built-in Download Manager.\r\n• Built in a modern Video and Audio player.\r\n• Built in custom Sleeptimer.\r\n• Import videos to Photos or directly into the YTKPlus library.\r\n• Block all advertisements for a clean experience.\r\n• 🎯 Fixes Playback 'Something went wrong' Exclusive.\r\n• Play media in the background.\r\n• Stream HD videos over Wi-Fi, 3G, 4G, or 5G.\r\n• Streaming and downloading 2k-4k videos on Supported Device ip15 and later.\r\n• Set default playback quality for Wi-Fi and Cellular.\r\n• Customize or hide tab bar icons and layouts.\r\n• Includes built-in SponsorBlock integration.\r\n• Picture in Picture (PiP).\r\n• And many more settings…\r\n• Supports iPadOS.",
       "iconURL": "https://repo.ikghd.me/assets/icons/me.ikghd.ytkplus.png",
       "tintColor": "fa2942",
-      "size": 147086932,
+      "size": 148318075,
       "screenshotURLs": [
         "https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/1.PNG",
         "https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/2.PNG",
@@ -60,7 +60,9 @@
         "https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/10.PNG",
         "https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/11.PNG",
         "https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/12.PNG",
-        "https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/13.PNG"
+        "https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/13.PNG",
+        "https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/14.PNG",
+        "https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/15.PNG"
       ],
       "appPermissions": {
         "entitlements": [
