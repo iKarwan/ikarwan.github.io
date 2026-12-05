@@ -1,7 +1,7 @@
 <package>
    <id>me.ikghd.inkplus</id>
     <name>iNKillerPlus</name>
-    <version>5.4.5</version>
+    <version>5.5</version>
     <compatibility>
         <firmware>
             <miniOS>15.1</miniOS>
@@ -22,15 +22,15 @@
     </jailed>
 
     <version2>
-      <version2>5.4.5</version2>
+      <version2>5.5</version2>
     </version2>
 
     <appcomp>
-      <appcomp> v409.1 - v456.0</appcomp>
+      <appcomp> v409.1 - v457.0</appcomp>
     </appcomp>
 
     <date>
-      <date>Nov 21, 2026</date>
+      <date>Dec 05, 2026</date>
     </date>
 
     <price>
@@ -44,13 +44,13 @@
       <change>· Local story seen, View stories without notifying the recipient or sending view activity to Instagram servers</change>
       <change>· make sure seen manually is enabled when u want to use local seen</change>
 
-      <change>· Add compatibility for iG v454+</change>
+      <change>· Add compatibility for iG v456+</change>
       <change>· Fixes story icons on v450+</change>
       <change>· Fixes Grid view icon</change>
       <change>· Fixes Grid mode may crashes in v450+</change>
       <change>· Other fixes &amp; improvements</change>
 
-      <change>· Updated base IPA to Instagram v456.0</change>
+      <change>· Updated base IPA to Instagram v457.0</change>
     </changelog>
 
 

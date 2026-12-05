@@ -17,6 +17,16 @@
       "imageURL": "https://ikghd.site/assets/ytkplus.png",
       "notify": true,
       "appID": "com.google.ios.youtube"
+    },
+    {
+      "title": "iNKillerPlus 5.5 Released!",
+      "identifier": "inkplus-6-9",
+      "caption": "Instagam 457.1 is here! App Icon Customization, anonymously view stories, DM, and many more.",
+      "date": "2026-12-05",
+      "tintColor": "ff7c9f",
+      "imageURL": "https://ikghd.site/assets/inkplus.png",
+      "notify": true,
+      "appID": "com.google.ios.youtube"
     }
   ],
   "featuredApps": [
@@ -94,23 +104,23 @@
       "bundleIdentifier": "com.burbn.instagram",
       "developerName": "iKarwan",
       "subtitle": "A whole new Instagram experience!",
-      "version": "456.0.0",
+      "version": "457.1.0",
       "versions": [
         {
-          "version": "456.0.0",
-          "date": "2026-11-19",
-          "localizedDescription": "• Fixes join live anonymously\n- Add long press on lives comments to show-hide comments\n- Local story seen out of expermint now fully stable\n- Local story seen, View stories without notifying the recipient or sending view activity to Instagram servers\n- make sure seen manually is enabled when u want to use local seen\n- Add compatibility for iG v454+\n- Fixes story icons on v450+\n- Grid mode may crashes in v450+\n- Updated base IPA to Instagram v456.0",
-          "downloadURL": "https://ikghd.site/ipa/Instagram_456.0_iNKillerPlus_5.4.ipa",
-          "size": 314748131,
+          "version": "457.1.0",
+          "date": "2026-12-05",
+          "localizedDescription": "• Fixes join live anonymously\n- Add long press on lives comments to show-hide comments\n- Local story seen out of expermint now fully stable\n- Local story seen, View stories without notifying the recipient or sending view activity to Instagram servers\n- make sure seen manually is enabled when u want to use local seen\n- Add compatibility for iG v456+\n- Fixes story icons on v450+\n- Grid mode may crashes in v450+\n- Updated base IPA to Instagram v457.0",
+          "downloadURL": "https://ikghd.site/ipa/Instagram_457.0_iNKillerPlus_5.5.ipa",
+          "size": 313529777,
           "minOSVersion": "16.3"
         }
       ],
-      "versionDate": "2026-11-19",
-      "downloadURL": "https://ikghd.site/ipa/Instagram_456.0_iNKillerPlus_5.4.ipa",
+      "versionDate": "2026-12-05",
+      "downloadURL": "https://ikghd.site/ipa/Instagram_457.0_iNKillerPlus_5.5.ipa",
       "localizedDescription": "• To enter the settings, go to Profile tab and click the ⚙️ Gear icon next to your Instagram name, or long-press on the Home button / Instagram logo\r\n• Download videos from Posts, IGTV, Reels, and DMs (HD / SD).\r\n• Save images from Posts, Stories, private DMs, and Profiles.\r\n• Save and merge photos with music as Slideshow.\r\n• Block all promo ads in Feed, Stories, and Reels.\r\n• Quick Seen/Unseen toggle for Stories and DMs.\r\n• Ghost Typing mode.\r\n• Hide tabs like Explore, Reels, and Create.\r\n• Keep unsent messages + storing it in logs.\r\n• Alternative Icon theme change.\r\n• Profile analyzer (analyze fully your profile following status).\r\n• Feed Grid & list View.\r\n• Fake location.\r\n• Copy text such as Comments, Descriptions, or Bio.\r\n• Confirmation prompts before liking, commenting, calling, or reposting.\r\n• And many more settings...\r\n• Supports iPadOS.",
       "iconURL": "https://repo.ikghd.me/assets/icons/me.ikghd.inkplus.png",
       "tintColor": "ff7c9f",
-      "size": 314748131,
+      "size": 313529777,
       "screenshotURLs": [
         "https://repo.ikghd.me/depictions/me.ikghd.inkplus/screenshots/1.PNG",
         "https://repo.ikghd.me/depictions/me.ikghd.inkplus/screenshots/2.PNG",
