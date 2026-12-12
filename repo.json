@@ -2,7 +2,7 @@
   "name": "iKG Workspace",
   "identifier": "me.ikghd.repo",
   "subtitle": "Official iKarwan iPA Repo",
-  "description": "Welcome to iKarwan's source! Here you'll find all of my tweked apps.",
+  "description": "Welcome to iKarwan's source! Here you'll find all of my tweaked apps.",
   "iconURL": "https://ikghd.site/assets/repo.png",
   "website": "https://repo.ikghd.me",
   "sourceURL": "https://ikghd.site/repo.json",
@@ -11,7 +11,7 @@
     {
       "title": "YTKillerPlus 6.9 Released!",
       "identifier": "ytkplus-6-9",
-      "caption": "YouTube 21.47 is here! Enjoy new features, Liquid Glass tabs, Queue Downloads, and many more.",
+      "caption": "YouTube 21.49 is here! Enjoy new features, premium app icon customization, Queue Downloads, and much more.",
       "date": "2026-12-04",
       "tintColor": "FA2942",
       "imageURL": "https://ikghd.site/assets/ytkplus.png",
@@ -20,10 +20,10 @@
     },
     {
       "title": "iNKillerPlus 5.5 Released!",
-      "identifier": "inkplus-6-9",
-      "caption": "Instagam 457.1 is here! App Icon Customization, anonymously view stories, DM, and many more.",
+      "identifier": "inkplus-5-5",
+      "caption": "Instagram 458.1 is here! Enjoy app icon customization, anonymous story viewing, DM features, and much more.",
       "date": "2026-12-05",
-      "tintColor": "ff7c9f",
+      "tintColor": "FF7C9F",
       "imageURL": "https://ikghd.site/assets/inkplus.png",
       "notify": true,
       "appID": "com.burbn.instagram"
@@ -40,23 +40,23 @@
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "iKarwan",
       "subtitle": "A whole new YouTube experience!",
-      "version": "21.47.6",
+      "version": "21.49.5",
       "versions": [
         {
-          "version": "21.47.6",
-          "date": "2026-12-04",
-          "localizedDescription": "• **New**\n- Add Subscriptions tab to the tab bar (enabled by default), with options to reorder or remove it in Tab Bar Settings.\n- Add a download queue with pause, resume, retry, and automatic recovery after app relaunch. A new tab appears while downloads are active.\n- Add the option to select individual or all photos from a post to save.\n- Add profile picture saving (long-press a profile photo to save it).\n- Add a toggle to enable or disable Picture-in-Picture (PiP).\n- Add playback resume for audio and video, picking up where you left off.\n- Add app icon customization for jailbroken and sideloaded devices running iOS 18 or earlier.\n\n- **Improvements**\n- Improve ad blocking.\n- Improve feed scrolling performance.\n- Improve suggestion removal.\n- Improve Shorts removal across the app when enabled.\n- Improve Shorts fullscreen mode.\n- Improve SponsorBlock automatic segment skipping.\n- Improve audio selection when downloading or playing regular videos and Shorts.\n- Improve video player swipe gestures.\n- Improve RTL support in both video and audio players.\n- Improve Liquid Glass support in the tab bar.\n- Improve Shorts auto-advance and default fullscreen behavior.\n- Enable YouTube Premium queue by default, with Play Next and Play Last options.\n- Include various other improvements and optimizations.\n\n- **Fixes**\n- Fix background playback issues in audio and video players.\n- Fix extra tab bar background colors, including dark backgrounds for icon-free tabs in the new YouTube style.\n- Fix coloring issues on iOS 18 and earlier.\n\n- Update IPA to YouTube v21.47",
-          "downloadURL": "https://ikghd.site/ipa/YouTube_21.47_YTKillerPlus_6.9.ipa",
-          "size": 148325729,
+          "version": "21.49.5",
+          "date": "2026-12-12",
+          "localizedDescription": "• **New**\n- Add Subscriptions tab to the tab bar (enabled by default), with options to reorder or remove it in Tab Bar Settings.\n- Add a download queue with pause, resume, retry, and automatic recovery after app relaunch. A new tab appears while downloads are active.\n- Add the option to select individual or all photos from a post to save.\n- Add profile picture saving (long-press a profile photo to save it).\n- Add a toggle to enable or disable Picture-in-Picture (PiP).\n- Add playback resume for audio and video, picking up where you left off.\n- Add app icon customization for jailbroken and sideloaded devices running iOS 18 or earlier.\n\n- **Improvements**\n- Improve ad blocking.\n- Improve feed scrolling performance.\n- Improve suggestion removal.\n- Improve Shorts removal across the app when enabled.\n- Improve Shorts fullscreen mode.\n- Improve SponsorBlock automatic segment skipping.\n- Improve audio selection when downloading or playing regular videos and Shorts.\n- Improve video player swipe gestures.\n- Improve RTL support in both video and audio players.\n- Improve Liquid Glass support in the tab bar.\n- Improve Shorts auto-advance and default fullscreen behavior.\n- Enable YouTube Premium queue by default, with Play Next and Play Last options.\n- Include various other improvements and optimizations.\n\n- **Fixes**\n- Fix background playback issues in audio and video players.\n- Fix extra tab bar background colors, including dark backgrounds for icon-free tabs in the new YouTube style.\n- Fix coloring issues on iOS 18 and earlier.\n\n- Update IPA to YouTube v21.49",
+          "downloadURL": "https://ikghd.site/ipa/YouTube_21.49_YTKillerPlus_6.9.ipa",
+          "size": 149824581,
           "minOSVersion": "17.0"
         }
       ],
-      "versionDate": "2026-12-04",
-      "downloadURL": "https://ikghd.site/ipa/YouTube_21.47_YTKillerPlus_6.9.ipa",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://ikghd.site/ipa/YouTube_21.49_YTKillerPlus_6.9.ipa",
       "localizedDescription": "• Download videos, audio, Shorts, and post images.\r\n• Enjoy full-speed 🚀 downloads with a built-in Download Manager.\r\n• Built in a modern Video and Audio player.\r\n• Built in custom Sleeptimer.\r\n• Import videos to Photos or directly into the YTKPlus library.\r\n• Block all advertisements for a clean experience.\r\n• 🎯 Fixes Playback 'Something went wrong' Exclusive.\r\n• Play media in the background.\r\n• Stream HD videos over Wi-Fi, 3G, 4G, or 5G.\r\n• Streaming and downloading 2k-4k videos on Supported Device ip15 and later.\r\n• Set default playback quality for Wi-Fi and Cellular.\r\n• Customize or hide tab bar icons and layouts.\r\n• Includes built-in SponsorBlock integration.\r\n• Picture in Picture (PiP).\r\n• And many more settings…\r\n• Supports iPadOS.",
       "iconURL": "https://repo.ikghd.me/assets/icons/me.ikghd.ytkplus.png",
       "tintColor": "fa2942",
-      "size": 148325729,
+      "size": 149824581,
       "screenshotURLs": [
         "https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/1.PNG",
         "https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/2.PNG",
@@ -72,7 +72,8 @@
         "https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/12.PNG",
         "https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/13.PNG",
         "https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/14.PNG",
-        "https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/15.PNG"
+        "https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/15.PNG",
+        "https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/16.PNG"
       ],
       "appPermissions": {
         "entitlements": [
@@ -104,23 +105,23 @@
       "bundleIdentifier": "com.burbn.instagram",
       "developerName": "iKarwan",
       "subtitle": "A whole new Instagram experience!",
-      "version": "457.1.0",
+      "version": "458.0.0",
       "versions": [
         {
-          "version": "457.1.0",
-          "date": "2026-12-05",
-          "localizedDescription": "• Fixes join live anonymously\n- Add long press on lives comments to show-hide comments\n- Local story seen out of expermint now fully stable\n- Local story seen, View stories without notifying the recipient or sending view activity to Instagram servers\n- make sure seen manually is enabled when u want to use local seen\n- Add compatibility for iG v456+\n- Fixes story icons on v450+\n- Grid mode may crashes in v450+\n- Updated base IPA to Instagram v457.0",
-          "downloadURL": "https://ikghd.site/ipa/Instagram_457.0_iNKillerPlus_5.5.ipa",
-          "size": 313529777,
+          "version": "458.0.0",
+          "date": "2026-12-12",
+          "localizedDescription": "• Fixes join live anonymously\n- Add long press on lives comments to show-hide comments\n- Local story seen out of expermint now fully stable\n- Local story seen, View stories without notifying the recipient or sending view activity to Instagram servers\n- make sure seen manually is enabled when u want to use local seen\n- Add compatibility for iG v456+\n- Fixes story icons on v450+\n- Grid mode may crashes in v450+\n- Updated base IPA to Instagram v458.0",
+          "downloadURL": "https://ikghd.site/ipa/Instagram_458.0_iNKillerPlus_5.5.ipa",
+          "size": 321219843,
           "minOSVersion": "16.3"
         }
       ],
-      "versionDate": "2026-12-05",
-      "downloadURL": "https://ikghd.site/ipa/Instagram_457.0_iNKillerPlus_5.5.ipa",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://ikghd.site/ipa/Instagram_458.0_iNKillerPlus_5.5.ipa",
       "localizedDescription": "• To enter the settings, go to Profile tab and click the ⚙️ Gear icon next to your Instagram name, or long-press on the Home button / Instagram logo\r\n• Download videos from Posts, IGTV, Reels, and DMs (HD / SD).\r\n• Save images from Posts, Stories, private DMs, and Profiles.\r\n• Save and merge photos with music as Slideshow.\r\n• Block all promo ads in Feed, Stories, and Reels.\r\n• Quick Seen/Unseen toggle for Stories and DMs.\r\n• Ghost Typing mode.\r\n• Hide tabs like Explore, Reels, and Create.\r\n• Keep unsent messages + storing it in logs.\r\n• Alternative Icon theme change.\r\n• Profile analyzer (analyze fully your profile following status).\r\n• Feed Grid & list View.\r\n• Fake location.\r\n• Copy text such as Comments, Descriptions, or Bio.\r\n• Confirmation prompts before liking, commenting, calling, or reposting.\r\n• And many more settings...\r\n• Supports iPadOS.",
       "iconURL": "https://repo.ikghd.me/assets/icons/me.ikghd.inkplus.png",
       "tintColor": "ff7c9f",
-      "size": 313529777,
+      "size": 321219843,
       "screenshotURLs": [
         "https://repo.ikghd.me/depictions/me.ikghd.inkplus/screenshots/1.PNG",
         "https://repo.ikghd.me/depictions/me.ikghd.inkplus/screenshots/2.PNG",
@@ -165,23 +166,23 @@
       "bundleIdentifier": "com.zhiliaoapp.musically",
       "developerName": "iKarwan",
       "subtitle": "A whole new TikTok experience!",
-      "version": "47.8.0",
+      "version": "48.1.0",
       "versions": [
         {
-          "version": "47.8.0",
-          "date": "2026-11-19",
-          "localizedDescription": "• Add country flag to the profile page to know the creator origin country\n- Add follow status to new profile style user name\n- Add v46.7+ compatibility.\n- Fix like confirmation bypass on double tap.\n- Fix post date display format.\n- Fix flag button not tappable.\n- Other fixes & improvements.\n- Update base IPA to TikTok v47.8",
-          "downloadURL": "https://ikghd.site/ipa/TikTok_47.8_TTKillerPlus_2.4.ipa",
-          "size": 511022687,
+          "version": "48.1.0",
+          "date": "2026-12-12",
+          "localizedDescription": "• Add country flag to the profile page to know the creator origin country\n- Add follow status to new profile style user name\n- Add v46.7+ compatibility.\n- Fix like confirmation bypass on double tap.\n- Fix post date display format.\n- Fix flag button not tappable.\n- Other fixes & improvements.\n- Update base IPA to TikTok v48.1",
+          "downloadURL": "https://ikghd.site/ipa/TikTok_48.1_TTKillerPlus_2.5.ipa",
+          "size": 536541709,
           "minOSVersion": "15.1"
         }
       ],
-      "versionDate": "2026-11-19",
-      "downloadURL": "https://ikghd.site/ipa/TikTok_47.8_TTKillerPlus_2.4.ipa",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://ikghd.site/ipa/TikTok_48.1_TTKillerPlus_2.5.ipa",
       "localizedDescription": "• To enter settings, long press on the Profile tab and click the ⚙️ Gear icon\r\n• Download videos from FEED, stories, and Explore.\r\n• Save photos from FEED, Stories, and Profiles.\r\n• Merge photos and music From post together.\r\n• Save Profiles avatar or expand it.\r\n• Block all promo ads in Feed, Stories, and Explore.\r\n• Quick Seen / Unseen toggle for Stories and DMs.\r\n• Hide tabs such as Friends, Create, and Inbox.\r\n• Copy profiles bio.\r\n• Add toggle Auto Like for live streaming.\r\n• Stream Post from Specific country.\r\n• Add country Flags and post Date on FEED.\r\n• Add Follow status to Profile, following, not following, friends.\r\n• And many more customization options...\r\n• Supports iPadOS.",
       "iconURL": "https://repo.ikghd.me/assets/icons/me.ikghd.ttkplus.png",
       "tintColor": "232621",
-      "size": 511022687,
+      "size": 536541709,
       "screenshotURLs": [
         "https://repo.ikghd.me/depictions/me.ikghd.ttkplus/screenshots/1.PNG",
         "https://repo.ikghd.me/depictions/me.ikghd.ttkplus/screenshots/2.PNG",

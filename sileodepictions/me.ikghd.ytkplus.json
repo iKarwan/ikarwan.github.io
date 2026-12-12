@@ -83,6 +83,12 @@
                           "accessibilityText":"Screenshot",
                           "url":"https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/15.PNG",
                           "fullSizeURL":"https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/15.PNG"
+                      },
+
+                      {
+                          "accessibilityText":"Screenshot",
+                          "url":"https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/16.PNG",
+                          "fullSizeURL":"https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/16.PNG"
                       }
 
                 ],
@@ -164,11 +170,16 @@
                           "url":"https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/14.PNG",
                           "fullSizeURL":"https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/14.PNG"
                       },
-
                       {
                           "accessibilityText":"Screenshot",
                           "url":"https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/15.PNG",
                           "fullSizeURL":"https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/15.PNG"
+                      },
+
+                      {
+                          "accessibilityText":"Screenshot",
+                          "url":"https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/16.PNG",
+                          "fullSizeURL":"https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/16.PNG"
                       }
 
                     ],
@@ -229,7 +240,7 @@
             },
 
             {
-                "markdown": "- **New**\n- Add Subscriptions tab to the tab bar (enabled by default), with options to reorder or remove it in Tab Bar Settings.\n- Add a download queue with pause, resume, retry, and automatic recovery after app relaunch. A new tab appears while downloads are active.\n- Add the option to select individual or all photos from a post to save.\n- Add profile picture saving (long-press a profile photo to save it).\n- Add a toggle to enable or disable Picture-in-Picture (PiP).\n- Add playback resume for audio and video, picking up where you left off.\n- Add app icon customization for jailbroken and sideloaded devices running iOS 18 or earlier.\n\n- **Improvements**\n- Improve ad blocking.\n- Improve feed scrolling performance.\n- Improve suggestion removal.\n- Improve Shorts removal across the app when enabled.\n- Improve Shorts fullscreen mode.\n- Improve SponsorBlock automatic segment skipping.\n- Improve audio selection when downloading or playing regular videos and Shorts.\n- Improve video player swipe gestures.\n- Improve RTL support in both video and audio players.\n- Improve Liquid Glass support in the tab bar.\n- Improve Shorts auto-advance and default fullscreen behavior.\n- Enable YouTube Premium queue by default, with Play Next and Play Last options.\n- Include various other improvements and optimizations.\n\n- **Fixes**\n- Fix background playback issues in audio and video players.\n- Fix extra tab bar background colors, including dark backgrounds for icon-free tabs in the new YouTube style.\n- Fix coloring issues on iOS 18 and earlier.\n\n- Update IPA to YouTube v21.47",
+                "markdown": "- Add premium app icon theme customize\n- Fixes select the correct photo for posts with multiple Photos\n- Fixes show quick look for profile photo on home and channels as it was hidden in previous versions\n- Fixes canncel for backup not showingor cancelling in some cases\n- Add slide right or left for download manager\n-  **New**\n- Add Subscriptions tab to the tab bar (enabled by default), with options to reorder or remove it in Tab Bar Settings.\n- Add a download queue with pause, resume, retry, and automatic recovery after app relaunch. A new tab appears while downloads are active.\n- Add the option to select individual or all photos from a post to save.\n- Add profile picture saving (long-press a profile photo to save it).\n- Add a toggle to enable or disable Picture-in-Picture (PiP).\n- Add playback resume for audio and video, picking up where you left off.\n- Add app icon customization for jailbroken and sideloaded devices running iOS 18 or earlier.\n\n- **Improvements**\n- Improve ad blocking.\n- Improve feed scrolling performance.\n- Improve suggestion removal.\n- Improve Shorts removal across the app when enabled.\n- Improve Shorts fullscreen mode.\n- Improve SponsorBlock automatic segment skipping.\n- Improve audio selection when downloading or playing regular videos and Shorts.\n- Improve video player swipe gestures.\n- Improve RTL support in both video and audio players.\n- Improve Liquid Glass support in the tab bar.\n- Improve Shorts auto-advance and default fullscreen behavior.\n- Enable YouTube Premium queue by default, with Play Next and Play Last options.\n- Include various other improvements and optimizations.\n\n- **Fixes**\n- Fix background playback issues in audio and video players.\n- Fix extra tab bar background colors, including dark backgrounds for icon-free tabs in the new YouTube style.\n- Fix coloring issues on iOS 18 and earlier.\n\n- Update IPA to YouTube v21.49",
                 "title": "changelog",
                 "useBoldText": true,
                 "class": "DepictionMarkdownView",
@@ -246,12 +257,12 @@
             },
             {
                 "title": "Version",
-                "text": "6.9",
+                "text": "6.9.1",
                 "class": "DepictionTableTextView"
             },
             {
                 "title": "Updated",
-                "text": "Dec 04, 2026",
+                "text": "Dec 12, 2026",
                 "class": "DepictionTableTextView"
             },
             {
@@ -291,7 +302,7 @@
             },
             {
                 "title": "app Compatibility",
-                "text": " v21.10.2 - v21.47",
+                "text": " v21.10.2 - v21.49",
                 "class": "DepictionTableTextView"
             },
             {
