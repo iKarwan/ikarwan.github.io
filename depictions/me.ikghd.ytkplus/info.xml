@@ -1,7 +1,7 @@
 <package>
    <id>me.ikghd.ytkplus</id>
     <name>YTKillerPlus</name>
-    <version>6.9.1</version>
+    <version>6.9.2</version>
     <compatibility>
         <firmware>
             <miniOS>15.1</miniOS>
@@ -22,7 +22,7 @@
     </jailed>
 
     <version2>
-      <version2>6.9.1</version2>
+      <version2>6.9.2</version2>
     </version2>
 
     <appcomp>
@@ -30,7 +30,7 @@
     </appcomp>
 
     <date>
-      <date>Dec 12, 2026</date>
+      <date>Dec 13, 2026</date>
     </date>
 
     <price>
@@ -44,6 +44,7 @@
       <change>· Fixes show quick look for profile photo on home and channels as it was hidden in previous versions</change>
       <change>· Fixes canncel for backup not showingor cancelling in some cases</change>
       <change>· Add slide right or left for download manager</change>
+      <change>· Fixes legacy quality crashes on newer YT versions</change>
       <change>· other Improvements</change>
       <change>·</change>
       <change>· New</change>
