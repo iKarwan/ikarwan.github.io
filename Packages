@@ -98,17 +98,17 @@ SileoDepiction: https://repo.ikghd.me/sileodepictions/me.ikghd.pmp.json
 Icon: https://repo.ikghd.me/assets/icons/me.ikghd.pmp.png
 
 Package: me.ikghd.ttkplus
-Version: 2.5
+Version: 2.6
 Section: Tweaks
 Maintainer: iKarwan <ikghd3@gmail.com>
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
 Architecture: iphoneos-arm64e
-Filename: ./debs/me.ikghd.ttkplus_2.5_iphoneos-arm64e.deb
-Size: 294230
-Installed-Size: 1160
-MD5sum: 3c9cdfd68803f0c5ef11e61de933a72c
-SHA1: 6497eb0b0d9bb0db87157405c038042230604841
-SHA256: 0059221781db9cf705e97da5e2dd138508b32acf08001acc6e7ea8b18bd5de1b
+Filename: ./debs/me.ikghd.ttkplus_2.6_iphoneos-arm64e.deb
+Size: 315450
+Installed-Size: 1228
+MD5sum: ce7a638d93c6c2e2482f2f620251220a
+SHA1: 8799fa041537528f5445e977ed71e82f5382d9c2
+SHA256: 587213b33157f1a8cb05703751d35b6e9b334a51dffb344eb1c37a896f11018b
 Description: a whole new TikTok Experience!
 Name: TTKillerPlus
 Author: iKarwan <ikghd3@gmail.com>
@@ -117,17 +117,17 @@ SileoDepiction: https://repo.ikghd.me/sileodepictions/me.ikghd.ttkplus.json
 Icon: https://repo.ikghd.me/assets/icons/me.ikghd.ttkplus.png
 
 Package: me.ikghd.ttkplus
-Version: 2.5
+Version: 2.6
 Section: Tweaks
 Maintainer: iKarwan <ikghd3@gmail.com>
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
 Architecture: iphoneos-arm
-Filename: ./debs/me.ikghd.ttkplus_2.5_iphoneos-arm.deb
-Size: 295036
-Installed-Size: 1160
-MD5sum: 370f750c4d9a9de49dc4b60fd80bdaa5
-SHA1: 2c3885b1aad3007258018037287fec4be126cbe8
-SHA256: 6d8ec32810e294d3e3bd231514e9857d5e539aa0a27c98909a0f7aa91ece4f03
+Filename: ./debs/me.ikghd.ttkplus_2.6_iphoneos-arm.deb
+Size: 316180
+Installed-Size: 1228
+MD5sum: 0035515a24de5da561bdb21744d46afc
+SHA1: 6a63a2c18941b886a2dac61c5cdb1740d805fabd
+SHA256: a7cf6d19141aa1ff3919096072ce8c1f3226c2373da129c385b479ece168b1a3
 Description: a whole new TikTok Experience!
 Name: TTKillerPlus
 Author: iKarwan <ikghd3@gmail.com>
@@ -136,17 +136,17 @@ SileoDepiction: https://repo.ikghd.me/sileodepictions/me.ikghd.ttkplus.json
 Icon: https://repo.ikghd.me/assets/icons/me.ikghd.ttkplus.png
 
 Package: me.ikghd.ttkplus
-Version: 2.5
+Version: 2.6
 Section: Tweaks
 Maintainer: iKarwan <ikghd3@gmail.com>
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
 Architecture: iphoneos-arm64
-Filename: ./debs/me.ikghd.ttkplus_2.5_iphoneos-arm64.deb
-Size: 295256
-Installed-Size: 1160
-MD5sum: 3e5853006bed2ccbe31d5aa97e31dcc6
-SHA1: 0a6b5f2058b154fb19ef16671b896649564f0b12
-SHA256: 5617535f1d524b02ce0498ccbf71df0259561a9fffc5ef27d8356c64e5a4d365
+Filename: ./debs/me.ikghd.ttkplus_2.6_iphoneos-arm64.deb
+Size: 316296
+Installed-Size: 1228
+MD5sum: 01f8825ee9708b7fbdbd1790ab1eb7df
+SHA1: 9ebf032d5c140816c2742722cb12e27cb28e8f0d
+SHA256: 60674bf0d25b8585e9972385d2d87d0a309b8f64fe90b4be13bb7811397cba65
 Description: a whole new TikTok Experience!
 Name: TTKillerPlus
 Author: iKarwan <ikghd3@gmail.com>

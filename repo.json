@@ -27,6 +27,16 @@
       "imageURL": "https://ikghd.site/assets/inkplus.png",
       "notify": true,
       "appID": "com.burbn.instagram"
+    },
+    {
+      "title": "TTKillerPlus 2.6 Released!",
+      "identifier": "ttkplus-2-6",
+      "caption": "TikTok 48.2 is here! Enjoy new features, Download enhancements, app icon customization, country flags, follow status, and much more.",
+      "date": "2026-12-15",
+      "tintColor": "232621",
+      "imageURL": "https://ikghd.site/assets/ttkplus.png",
+      "notify": true,
+      "appID": "com.zhiliaoapp.musically"
     }
   ],
   "featuredApps": [
@@ -166,30 +176,31 @@
       "bundleIdentifier": "com.zhiliaoapp.musically",
       "developerName": "iKarwan",
       "subtitle": "A whole new TikTok experience!",
-      "version": "48.1.0",
+      "version": "48.2.0",
       "versions": [
         {
-          "version": "48.1.0",
-          "date": "2026-12-12",
-          "localizedDescription": "• Add country flag to the profile page to know the creator origin country\n- Add follow status to new profile style user name\n- Add v46.7+ compatibility.\n- Fix like confirmation bypass on double tap.\n- Fix post date display format.\n- Fix flag button not tappable.\n- Other fixes & improvements.\n- Update base IPA to TikTok v48.1",
-          "downloadURL": "https://ikghd.site/ipa/TikTok_48.1_TTKillerPlus_2.5.ipa",
-          "size": 536541709,
+          "version": "48.2.0",
+          "date": "2026-12-15",
+          "localizedDescription": "• New\n- Add quality picker with HD Original quality option.\n- Add download progress percentage.\n- Add app icon theme customization.\n- Add option to hide tab bar labels.\n- Add profile background customization.\n- Improvements\n- Improve ad blocking.\n- Improve recommendation hiding, including LIVE, Stories, Shop, and more.\n- Improve LIVE auto-click.\n- Improve photo merging and music slideshow creation.\n- Improve FEED scrolling to 120Hz on supported devices.\n- Improve download icon layout on iPhone and iPad.\n- Improve Clear Display and Restore.\n- Improve country selection when streaming videos, including better handling of restricted countries.\n- Fixes\n- Fix tab bar labels.\n- Fix Liquid Glass on iPhone.\n- Fix FEED scrolling.\n- Fix Stories seen status being sent.\n- Fix possible crashes when opening Stories or advancing to the next Story.\n- Fix download button disappearing when advancing to the next Story.\n- Align the Stories eye/seen button with the download icons.\n- Update base IPA to TikTok v48.2",
+          "downloadURL": "https://ikghd.site/ipa/TikTok_48.2_TTKillerPlus_2.6.ipa",
+          "size": 544068922,
           "minOSVersion": "15.1"
         }
       ],
-      "versionDate": "2026-12-12",
-      "downloadURL": "https://ikghd.site/ipa/TikTok_48.1_TTKillerPlus_2.5.ipa",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://ikghd.site/ipa/TikTok_48.2_TTKillerPlus_2.6.ipa",
       "localizedDescription": "• To enter settings, long press on the Profile tab and click the ⚙️ Gear icon\r\n• Download videos from FEED, stories, and Explore.\r\n• Save photos from FEED, Stories, and Profiles.\r\n• Merge photos and music From post together.\r\n• Save Profiles avatar or expand it.\r\n• Block all promo ads in Feed, Stories, and Explore.\r\n• Quick Seen / Unseen toggle for Stories and DMs.\r\n• Hide tabs such as Friends, Create, and Inbox.\r\n• Copy profiles bio.\r\n• Add toggle Auto Like for live streaming.\r\n• Stream Post from Specific country.\r\n• Add country Flags and post Date on FEED.\r\n• Add Follow status to Profile, following, not following, friends.\r\n• And many more customization options...\r\n• Supports iPadOS.",
       "iconURL": "https://repo.ikghd.me/assets/icons/me.ikghd.ttkplus.png",
       "tintColor": "232621",
-      "size": 536541709,
+      "size": 544068922,
       "screenshotURLs": [
         "https://repo.ikghd.me/depictions/me.ikghd.ttkplus/screenshots/1.PNG",
         "https://repo.ikghd.me/depictions/me.ikghd.ttkplus/screenshots/2.PNG",
         "https://repo.ikghd.me/depictions/me.ikghd.ttkplus/screenshots/3.PNG",
         "https://repo.ikghd.me/depictions/me.ikghd.ttkplus/screenshots/4.PNG",
         "https://repo.ikghd.me/depictions/me.ikghd.ttkplus/screenshots/5.PNG",
-        "https://repo.ikghd.me/depictions/me.ikghd.ttkplus/screenshots/6.PNG"
+        "https://repo.ikghd.me/depictions/me.ikghd.ttkplus/screenshots/6.PNG",
+        "https://repo.ikghd.me/depictions/me.ikghd.ttkplus/screenshots/7.PNG"
       ],
       "appPermissions": {
         "entitlements": [

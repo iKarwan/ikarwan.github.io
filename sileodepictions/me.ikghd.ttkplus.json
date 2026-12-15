@@ -36,7 +36,13 @@
                           "accessibilityText":"Screenshot",
                           "url":"https://repo.ikghd.me/depictions/me.ikghd.ttkplus/screenshots/6.PNG",
                           "fullSizeURL":"https://repo.ikghd.me/depictions/me.ikghd.ttkplus/screenshots/6.PNG"
+                      },
+                      {
+                          "accessibilityText":"Screenshot",
+                          "url":"https://repo.ikghd.me/depictions/me.ikghd.ttkplus/screenshots/7.PNG",
+                          "fullSizeURL":"https://repo.ikghd.me/depictions/me.ikghd.ttkplus/screenshots/7.PNG"
                       }
+
 
                 ],
                 "ipad":{
@@ -72,6 +78,11 @@
                           "accessibilityText":"Screenshot",
                           "url":"https://repo.ikghd.me/depictions/me.ikghd.ttkplus/screenshots/6.PNG",
                           "fullSizeURL":"https://repo.ikghd.me/depictions/me.ikghd.ttkplus/screenshots/6.PNG"
+                      },
+                      {
+                          "accessibilityText":"Screenshot",
+                          "url":"https://repo.ikghd.me/depictions/me.ikghd.ttkplus/screenshots/7.PNG",
+                          "fullSizeURL":"https://repo.ikghd.me/depictions/me.ikghd.ttkplus/screenshots/7.PNG"
                       }
 
 
@@ -134,7 +145,7 @@
             },
 
             {
-                "markdown": "- Fixes and improvemnets\n- Fixes injection for jailbreaks may not be injected due to bundle iD missing\n- Add country flag to the profile page to know the creator origin country\n- Add follow status to new profile style user name\n- Add v46.7+ compatibility.\n- Fix like confirmation bypass on double tap.\n- Fix post date display format.\n- Fix flag button not tappable.\n- Other fixes & improvements.\n- Update base IPA to TikTok v48.1",
+                "markdown": "- New\n- Add quality picker with HD Original quality option.\n- Add download progress percentage.\n- Add app icon theme customization.\n- Add option to hide tab bar labels.\n- Add profile background customization.\n- Improvements\n- Improve ad blocking.\n- Improve recommendation hiding, including LIVE, Stories, Shop, and more.\n- Improve LIVE auto-click.\n- Improve photo merging and music slideshow creation.\n- Improve FEED scrolling to 120Hz on supported devices.\n- Improve download icon layout on iPhone and iPad.\n- Improve Clear Display and Restore.\n- Improve country selection when streaming videos, including better handling of restricted countries.\n- Fixes\n- Fix tab bar labels.\n- Fix Liquid Glass on iPhone.\n- Fix FEED scrolling.\n- Fix Stories seen status being sent.\n- Fix possible crashes when opening Stories or advancing to the next Story.\n- Fix download button disappearing when advancing to the next Story.\n- Align the Stories eye/seen button with the download icons.\n- Update base IPA to TikTok v48.2",
                 "title": "changelog",
                 "useBoldText": true,
                 "class": "DepictionMarkdownView",
@@ -151,12 +162,12 @@
             },
             {
                "title":"Version",
-               "text":"2.5",
+               "text":"2.6",
                "class":"DepictionTableTextView"
             },
             {
                 "title": "Updated",
-                "text": "Dec 12, 2026",
+                "text": "Dec 15, 2026",
                 "class": "DepictionTableTextView"
             },
             {
@@ -196,7 +207,7 @@
             },
             {
                 "title": "app Compatibility",
-                "text": " v45.0.0 - v48.1",
+                "text": " v45.0.0 - v48.2",
                 "class": "DepictionTableTextView"
             },
             {

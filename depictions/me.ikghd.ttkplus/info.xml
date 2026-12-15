@@ -1,7 +1,7 @@
 <package>
    <id>me.ikghd.ttkplus</id>
     <name>TTKillerPlus</name>
-    <version>2.5</version>
+    <version>2.6</version>
     <compatibility>
         <firmware>
             <miniOS>15.1</miniOS>
@@ -22,15 +22,15 @@
     </jailed>
 
     <version2>
-      <version2>2.5</version2>
+      <version2>2.6</version2>
     </version2>
 
     <appcomp>
-      <appcomp> v45.0.0 - v48.1</appcomp>
+      <appcomp> v45.0.0 - v48.2</appcomp>
     </appcomp>
 
     <date>
-      <date>Dec 12, 2026</date>
+      <date>Dec 15, 2026</date>
     </date>
 
     <price>
@@ -38,16 +38,41 @@
     </price>
 
     <changelog>
-      <change>· Fixes and improvemnets</change>
 
-      <change>· Fixes injection for jailbreaks may not be injected due to bundle iD missing</change>
-      <change>· Add country flag to the profile page to know the creator origin country</change>
-      <change>· Add follow status to new profile style user name</change>
-      <change>· Add v47.7+ compatibility</change>
-      <change>· Fix like confirmation bypass on double tap</change>
-      <change>· Fix post date display format</change>
-      <change>· Other fixes &amp; improvements</change>
-      <change>· Updated base IPA to TikTok v48.1</change>
+      <change>·</change>
+      <change>· New</change>
+      <change>·</change>
+      <change>· Add quality picker with HD Original quality option.</change>
+      <change>· Add download progress percentage.</change>
+      <change>· Add app icon theme customization.</change>
+      <change>· Add option to hide tab bar labels.</change>
+      <change>· Add profile background customization (go to Profile, tap the Edit button, and change your profile background).</change>
+
+      <change>·</change>
+      <change>· Improvements</change>
+      <change>·</change>
+      <change>· Improve ad blocking.</change>
+      <change>· Improve recommendation hiding, including LIVE, Stories, Shop, and more.</change>
+      <change>· Improve LIVE auto-click.</change>
+      <change>· Improve photo merging and music slideshow creation.</change>
+      <change>· Improve FEED scrolling to 120Hz on supported devices. For a smoother experience, go to TikTok Settings → Accessibility and enable Slower Scroll Speed.</change>
+      <change>· Improve download icon layout on iPhone and iPad screens.</change>
+      <change>· Improve Clear Display and Restore.</change>
+      <change>· Improve country selection when streaming videos, including better handling of countries with default restrictions.</change>
+
+      <change>·</change>
+      <change>· Fixes</change>
+      <change>·</change>
+      <change>· Fix tab bar labels.</change>
+      <change>· Fix Liquid Glass on iPhone.</change>
+      <change>· Fix FEED scrolling.</change>
+      <change>· Fix Stories seen status being sent.</change>
+      <change>· Fix possible crashes when opening Stories or advancing to the next Story.</change>
+      <change>· Fix download button disappearing when advancing to the next Story.</change>
+      <change>· Align the Stories eye/seen button with the download icons.</change>
+      <change>·</change>
+
+      <change>· Updated base IPA to TikTok v48.2</change>
     </changelog>
 
 
@@ -128,6 +153,9 @@
       </screenshot>
       <screenshot>
           <image>6.PNG</image>
+      </screenshot>
+      <screenshot>
+          <image>7.PNG</image>
       </screenshot>
     </screenshots>
 
