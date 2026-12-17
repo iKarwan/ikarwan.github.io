@@ -162,12 +162,12 @@
             },
             {
                "title":"Version",
-               "text":"2.6",
+               "text":"2.6.1",
                "class":"DepictionTableTextView"
             },
             {
                 "title": "Updated",
-                "text": "Dec 15, 2026",
+                "text": "Dec 17, 2026",
                 "class": "DepictionTableTextView"
             },
             {
