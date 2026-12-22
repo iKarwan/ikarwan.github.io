@@ -155,7 +155,7 @@
             },
 
             {
-                "markdown": "- New\n- Add quality picker with HD Original quality option.\n- Add download progress percentage.\n- Add app icon theme customization.\n- Add option to hide tab bar labels.\n- Add profile background customization.\n- Improvements\n- Improve ad blocking.\n- Improve recommendation hiding, including LIVE, Stories, Shop, and more.\n- Improve LIVE auto-click.\n- Improve photo merging and music slideshow creation.\n- Improve FEED scrolling to 120Hz on supported devices.\n- Improve download icon layout on iPhone and iPad.\n- Improve Clear Display and Restore.\n- Improve country selection when streaming videos, including better handling of restricted countries.\n- Fixes\n- Fix tab bar labels.\n- Fix Liquid Glass on iPhone.\n- Fix FEED scrolling.\n- Fix Stories seen status being sent.\n- Fix possible crashes when opening Stories or advancing to the next Story.\n- Fix download button disappearing when advancing to the next Story.\n- Align the Stories eye/seen button with the download icons.\n- Update base IPA to TikTok v48.2",
+                "markdown": "- Add ful HD qulity support 2k-4k if video supporting it\n- Add open in following top tab bar instead of for you.\n- New\n- Add quality picker with HD Original quality option.\n- Add download progress percentage.\n- Add app icon theme customization.\n- Add option to hide tab bar labels.\n- Add profile background customization.\n- Improvements\n- Improve ad blocking.\n- Improve recommendation hiding, including LIVE, Stories, Shop, and more.\n- Improve LIVE auto-click.\n- Improve photo merging and music slideshow creation.\n- Improve FEED scrolling to 120Hz on supported devices.\n- Improve download icon layout on iPhone and iPad.\n- Improve Clear Display and Restore.\n- Improve country selection when streaming videos, including better handling of restricted countries.\n- Fixes\n- Fix tab bar labels.\n- Fix Liquid Glass on iPhone.\n- Fix FEED scrolling.\n- Fix Stories seen status being sent.\n- Fix possible crashes when opening Stories or advancing to the next Story.\n- Fix download button disappearing when advancing to the next Story.\n- Align the Stories eye/seen button with the download icons.\n- Update base IPA to TikTok v48.3",
                 "title": "changelog",
                 "useBoldText": true,
                 "class": "DepictionMarkdownView",
@@ -172,12 +172,12 @@
             },
             {
                "title":"Version",
-               "text":"2.6.1",
+               "text":"2.7",
                "class":"DepictionTableTextView"
             },
             {
                 "title": "Updated",
-                "text": "Dec 17, 2026",
+                "text": "Dec 22, 2026",
                 "class": "DepictionTableTextView"
             },
             {
@@ -217,7 +217,7 @@
             },
             {
                 "title": "app Compatibility",
-                "text": " v45.0.0 - v48.2",
+                "text": " v45.0.0 - v48.3",
                 "class": "DepictionTableTextView"
             },
             {

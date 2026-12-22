@@ -1,7 +1,7 @@
 <package>
    <id>me.ikghd.ttkplus</id>
     <name>TTKillerPlus</name>
-    <version>2.6.1</version>
+    <version>2.7</version>
     <compatibility>
         <firmware>
             <miniOS>15.1</miniOS>
@@ -22,15 +22,15 @@
     </jailed>
 
     <version2>
-      <version2>2.6.1</version2>
+      <version2>2.7</version2>
     </version2>
 
     <appcomp>
-      <appcomp> v45.0.0 - v48.2</appcomp>
+      <appcomp> v45.0.0 - v48.3</appcomp>
     </appcomp>
 
     <date>
-      <date>Dec 17, 2026</date>
+      <date>Dec 22, 2026</date>
     </date>
 
     <price>
@@ -39,8 +39,11 @@
 
     <changelog>
 
+      <change>· Add ful HD qulity support 2k-4k if video supporting it.</change>
+      <change>· Add open in following top tab bar instead of for you.</change>
+
       <change>·</change>
-      <change>· New</change>
+      <change>· New v2.6</change>
       <change>·</change>
       <change>· Add quality picker with HD Original quality option.</change>
       <change>· Add download progress percentage.</change>
@@ -72,7 +75,7 @@
       <change>· Align the Stories eye/seen button with the download icons.</change>
       <change>·</change>
 
-      <change>· Updated base IPA to TikTok v48.2</change>
+      <change>· Updated base IPA to TikTok v48.3</change>
     </changelog>
 
 

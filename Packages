@@ -1,53 +1,53 @@
 Package: me.ikghd.inkplus
-Version: 5.5.2
-Section: Tweaks
-Maintainer: iKarwan <ikghd3@gmail.com>
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
-Architecture: iphoneos-arm
-Filename: ./debs/me.ikghd.inkplus_5.5.2_iphoneos-arm.deb
-Size: 9419000
-Installed-Size: 26500
-MD5sum: 8064d8dc2ac9df282e6f1d4b99b0f4b6
-SHA1: 7587651ac85afda1a75ddc2f71e9a37d09078a35
-SHA256: dd3c49ddfc99d747edfba513608132eb97082aca30f2dd817a61bf6d96190cdf
-Description: a whole new Instagram Experience!
-Name: iNKillerPlus
-Author: iKarwan <ikghd3@gmail.com>
-Depiction: https://repo.ikghd.me/depictions/?p=me.ikghd.inkplus
-SileoDepiction: https://repo.ikghd.me/sileodepictions/me.ikghd.inkplus.json
-Icon: https://repo.ikghd.me/assets/icons/me.ikghd.inkplus.png
-
-Package: me.ikghd.inkplus
-Version: 5.5.2
-Section: Tweaks
-Maintainer: iKarwan <ikghd3@gmail.com>
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
-Architecture: iphoneos-arm64e
-Filename: ./debs/me.ikghd.inkplus_5.5.2_iphoneos-arm64e.deb
-Size: 9417630
-Installed-Size: 26500
-MD5sum: cc8920ce286456745d023c1b788665b9
-SHA1: ec3c0fa84327e8766abbefdbf1663c0d67ed6f1c
-SHA256: 3f38b8f991930d96dd4869af637c1188081d6eb9c882f910696b98ed73b28b28
-Description: a whole new Instagram Experience!
-Name: iNKillerPlus
-Author: iKarwan <ikghd3@gmail.com>
-Depiction: https://repo.ikghd.me/depictions/?p=me.ikghd.inkplus
-SileoDepiction: https://repo.ikghd.me/sileodepictions/me.ikghd.inkplus.json
-Icon: https://repo.ikghd.me/assets/icons/me.ikghd.inkplus.png
-
-Package: me.ikghd.inkplus
-Version: 5.5.2
+Version: 5.6
 Section: Tweaks
 Maintainer: iKarwan <ikghd3@gmail.com>
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
 Architecture: iphoneos-arm64
-Filename: ./debs/me.ikghd.inkplus_5.5.2_iphoneos-arm64.deb
-Size: 9418718
-Installed-Size: 26500
-MD5sum: f64379b062ba94fe096b286eac1ec96b
-SHA1: 6c0fcaa0f584470ee8d7022ad123217a13b01f2a
-SHA256: 56dfdf529a55e7ee82cdd3574711fed3d75061c595ea04048918582eb2aa1d4d
+Filename: ./debs/me.ikghd.inkplus_5.6_iphoneos-arm64.deb
+Size: 9429598
+Installed-Size: 26552
+MD5sum: 31e0d720e958bb890a6fa8bccb624d9e
+SHA1: 4659869755029558b919d5bb4758484a7d4440e6
+SHA256: 7289f9354e4320a005aa2d99bb3ee9b88f47383da6e2de50a4c31dbc0cd7113b
+Description: a whole new Instagram Experience!
+Name: iNKillerPlus
+Author: iKarwan <ikghd3@gmail.com>
+Depiction: https://repo.ikghd.me/depictions/?p=me.ikghd.inkplus
+SileoDepiction: https://repo.ikghd.me/sileodepictions/me.ikghd.inkplus.json
+Icon: https://repo.ikghd.me/assets/icons/me.ikghd.inkplus.png
+
+Package: me.ikghd.inkplus
+Version: 5.6
+Section: Tweaks
+Maintainer: iKarwan <ikghd3@gmail.com>
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
+Architecture: iphoneos-arm
+Filename: ./debs/me.ikghd.inkplus_5.6_iphoneos-arm.deb
+Size: 9434460
+Installed-Size: 26552
+MD5sum: cb1917afb152015625d1f269e4ae8b7f
+SHA1: de276ed12aef5928133e402e2d2291b7eed14f69
+SHA256: b04a0fc922be01710e0a1eed3e36e5ee0d1c31a329ec65855c42d564b28bcf6e
+Description: a whole new Instagram Experience!
+Name: iNKillerPlus
+Author: iKarwan <ikghd3@gmail.com>
+Depiction: https://repo.ikghd.me/depictions/?p=me.ikghd.inkplus
+SileoDepiction: https://repo.ikghd.me/sileodepictions/me.ikghd.inkplus.json
+Icon: https://repo.ikghd.me/assets/icons/me.ikghd.inkplus.png
+
+Package: me.ikghd.inkplus
+Version: 5.6
+Section: Tweaks
+Maintainer: iKarwan <ikghd3@gmail.com>
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
+Architecture: iphoneos-arm64e
+Filename: ./debs/me.ikghd.inkplus_5.6_iphoneos-arm64e.deb
+Size: 9424710
+Installed-Size: 26552
+MD5sum: f81f932a6ae4a09ca5ba9c609477c298
+SHA1: cf76a7652bcb9069848091480c3d9c4ec2aa25af
+SHA256: ff49f2bc900940764198e53a871dc2a484df4a54575e99e1535957cab2f7290f
 Description: a whole new Instagram Experience!
 Name: iNKillerPlus
 Author: iKarwan <ikghd3@gmail.com>
@@ -98,17 +98,17 @@ SileoDepiction: https://repo.ikghd.me/sileodepictions/me.ikghd.pmp.json
 Icon: https://repo.ikghd.me/assets/icons/me.ikghd.pmp.png
 
 Package: me.ikghd.ttkplus
-Version: 2.6.1
+Version: 2.7
 Section: Tweaks
 Maintainer: iKarwan <ikghd3@gmail.com>
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
-Architecture: iphoneos-arm64
-Filename: ./debs/me.ikghd.ttkplus_2.6.1_iphoneos-arm64.deb
-Size: 317660
-Installed-Size: 1244
-MD5sum: 6f8aa9abdc62372695c6b1331b1c0361
-SHA1: 0704772601005276c778feeeee9bef461e3b7f62
-SHA256: e8b718caea287134990c4e48b1409b59a379f9bc837c5ee78fa1d29f2bf2bcff
+Architecture: iphoneos-arm64e
+Filename: ./debs/me.ikghd.ttkplus_2.7_iphoneos-arm64e.deb
+Size: 9158684
+Installed-Size: 25452
+MD5sum: e2a56a821d77706f6346b6896656df06
+SHA1: 1d1d5cc13b6ad0bf6f968db06f356d1cbf0ee94d
+SHA256: 4fef130c61097fe2c87840575ff86fec33b43c4a72cb124997c2b08152d35602
 Description: a whole new TikTok Experience!
 Name: TTKillerPlus
 Author: iKarwan <ikghd3@gmail.com>
@@ -117,17 +117,17 @@ SileoDepiction: https://repo.ikghd.me/sileodepictions/me.ikghd.ttkplus.json
 Icon: https://repo.ikghd.me/assets/icons/me.ikghd.ttkplus.png
 
 Package: me.ikghd.ttkplus
-Version: 2.6.1
+Version: 2.7
 Section: Tweaks
 Maintainer: iKarwan <ikghd3@gmail.com>
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
-Architecture: iphoneos-arm
-Filename: ./debs/me.ikghd.ttkplus_2.6.1_iphoneos-arm.deb
-Size: 317800
-Installed-Size: 1244
-MD5sum: 9692e58663a33c4b223a9d766f6d7fe4
-SHA1: cd852a696fbd12ea5cf89f08adbcf531fb989df9
-SHA256: e29afcd138864759d9c7c68a9866be68a7e1663605bac9d5a428118d5f21a9f6
+Architecture: iphoneos-arm64
+Filename: ./debs/me.ikghd.ttkplus_2.7_iphoneos-arm64.deb
+Size: 9156912
+Installed-Size: 25452
+MD5sum: 9dc78a038686ba0aca109da8cb2895dc
+SHA1: 29893831d1c671d997503b989b093c324407d602
+SHA256: 7a6a77925812d92fb60588519b193f0e64dc1ea0f3934182058e9b81f36b498b
 Description: a whole new TikTok Experience!
 Name: TTKillerPlus
 Author: iKarwan <ikghd3@gmail.com>
@@ -136,17 +136,17 @@ SileoDepiction: https://repo.ikghd.me/sileodepictions/me.ikghd.ttkplus.json
 Icon: https://repo.ikghd.me/assets/icons/me.ikghd.ttkplus.png
 
 Package: me.ikghd.ttkplus
-Version: 2.6.1
+Version: 2.7
 Section: Tweaks
 Maintainer: iKarwan <ikghd3@gmail.com>
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
-Architecture: iphoneos-arm64e
-Filename: ./debs/me.ikghd.ttkplus_2.6.1_iphoneos-arm64e.deb
-Size: 317686
-Installed-Size: 1228
-MD5sum: c78433e1037271e552dc14b35b8a18ee
-SHA1: fd919cffeb0d9264c75cbbb96c5a5ea6310b726c
-SHA256: ce515f1a6ef3226b8a688e96b014e71ffae67f01b86f9644917de89494fe88cb
+Architecture: iphoneos-arm
+Filename: ./debs/me.ikghd.ttkplus_2.7_iphoneos-arm.deb
+Size: 9160686
+Installed-Size: 25452
+MD5sum: be81a9e45c303dc10f8205439a07c7e5
+SHA1: babc60c111df0e0482935eb64bb45884f12cebf0
+SHA256: 35198d86282e604966ca8811046924006aced1e8f0ae25fd823e8cb8db4ffb3f
 Description: a whole new TikTok Experience!
 Name: TTKillerPlus
 Author: iKarwan <ikghd3@gmail.com>
@@ -155,17 +155,17 @@ SileoDepiction: https://repo.ikghd.me/sileodepictions/me.ikghd.ttkplus.json
 Icon: https://repo.ikghd.me/assets/icons/me.ikghd.ttkplus.png
 
 Package: me.ikghd.ytkplus
-Version: 6.9.4
+Version: 6.9.5
 Section: Tweaks
 Maintainer: iKarwan <ikghd3@gmail.com>
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
 Architecture: iphoneos-arm64e
-Filename: ./debs/me.ikghd.ytkplus_6.9.4_iphoneos-arm64e.deb
-Size: 9899256
-Installed-Size: 28100
-MD5sum: b0828c3ab423336265d848d4bbf2b752
-SHA1: 206e2a0eeae7ffdbdcfa6095d84ab3db6ccb2798
-SHA256: 723e8412cefd2744b78e688547414d45905e6bb2a61d5d8187571a91dcbaa607
+Filename: ./debs/me.ikghd.ytkplus_6.9.5_iphoneos-arm64e.deb
+Size: 9918212
+Installed-Size: 28152
+MD5sum: 3562a5a1ee6b72fa44f985647b29b865
+SHA1: c91af3aa1d384abbd675022d878dcf8e05e75582
+SHA256: a7342165c471680401be34ba8397f80f4bd0845eece7d984d373f7a95a1f6d28
 Description: a whole new YouTube Experience!
 Name: YTKillerPlus
 Author: iKarwan <ikghd3@gmail.com>
@@ -174,36 +174,36 @@ SileoDepiction: https://repo.ikghd.me/sileodepictions/me.ikghd.ytkplus.json
 Icon: https://repo.ikghd.me/assets/icons/me.ikghd.ytkplus.png
 
 Package: me.ikghd.ytkplus
-Version: 6.9.4
-Section: Tweaks
-Maintainer: iKarwan <ikghd3@gmail.com>
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
-Architecture: iphoneos-arm64
-Filename: ./debs/me.ikghd.ytkplus_6.9.4_iphoneos-arm64.deb
-Size: 9909102
-Installed-Size: 28120
-MD5sum: b4dc73c91e4ca0cd1c9de905065962fc
-SHA1: fb5f88c6d534e923833d6a19d4aaea7d73ab6e34
-SHA256: ce96aad6e53998f737a3f48a128efc52ea328a610fff050f209de3c2b026644c
-Description: a whole new YouTube Experience!
-Name: YTKillerPlus
-Author: iKarwan <ikghd3@gmail.com>
-Depiction: https://repo.ikghd.me/depictions/?p=me.ikghd.ytkplus
-SileoDepiction: https://repo.ikghd.me/sileodepictions/me.ikghd.ytkplus.json
-Icon: https://repo.ikghd.me/assets/icons/me.ikghd.ytkplus.png
-
-Package: me.ikghd.ytkplus
-Version: 6.9.4
+Version: 6.9.5
 Section: Tweaks
 Maintainer: iKarwan <ikghd3@gmail.com>
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
 Architecture: iphoneos-arm
-Filename: ./debs/me.ikghd.ytkplus_6.9.4_iphoneos-arm.deb
-Size: 9910088
-Installed-Size: 28120
-MD5sum: 2e063df9ef0245ba4d0ec37cc0dafc56
-SHA1: 60fa2f30d21399dec3bfbe988cbf2e959e078b46
-SHA256: 1faf4b0918697347d4eaf1f72fbacc4f0a7dcf793653fe0bdfd0a7f980149f3a
+Filename: ./debs/me.ikghd.ytkplus_6.9.5_iphoneos-arm.deb
+Size: 9921226
+Installed-Size: 28168
+MD5sum: 58c64c584553f7fbde0fc2f0edbe1403
+SHA1: 375393180a8b247bddc77df1b7e68a422984a8a2
+SHA256: 80cd9bbd93b68df52e082453ded100271fda7a3269d2f84e397adde23386305f
+Description: a whole new YouTube Experience!
+Name: YTKillerPlus
+Author: iKarwan <ikghd3@gmail.com>
+Depiction: https://repo.ikghd.me/depictions/?p=me.ikghd.ytkplus
+SileoDepiction: https://repo.ikghd.me/sileodepictions/me.ikghd.ytkplus.json
+Icon: https://repo.ikghd.me/assets/icons/me.ikghd.ytkplus.png
+
+Package: me.ikghd.ytkplus
+Version: 6.9.5
+Section: Tweaks
+Maintainer: iKarwan <ikghd3@gmail.com>
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
+Architecture: iphoneos-arm64
+Filename: ./debs/me.ikghd.ytkplus_6.9.5_iphoneos-arm64.deb
+Size: 9924456
+Installed-Size: 28168
+MD5sum: 467a5cb1c11ef4e235fa63cc29c611b9
+SHA1: 8669fc4eb2653c8e8bf26c97a55ea6dc9a493e94
+SHA256: 9d681cdf59e706e148321e29ee4badb7da34d0eea670b7f3abb5c81ebf79d1f1
 Description: a whole new YouTube Experience!
 Name: YTKillerPlus
 Author: iKarwan <ikghd3@gmail.com>
