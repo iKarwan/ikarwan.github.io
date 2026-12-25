@@ -172,12 +172,12 @@
             },
             {
                "title":"Version",
-               "text":"5.6",
+               "text":"5.6.1",
                "class":"DepictionTableTextView"
             },
             {
                 "title": "Updated",
-                "text": "Dec 22, 2026",
+                "text": "Dec 24, 2026",
                 "class": "DepictionTableTextView"
             },
             {
@@ -217,7 +217,7 @@
             },
             {
                 "title": "app Compatibility",
-                "text": " v409.1 - v459.1",
+                "text": " v409.1 - v460.0",
                 "class": "DepictionTableTextView"
             },
             {
