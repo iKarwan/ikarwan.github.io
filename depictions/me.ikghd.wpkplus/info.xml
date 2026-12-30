@@ -4,7 +4,7 @@
     <version>1.0</version>
     <compatibility>
         <firmware>
-            <miniOS>15.1</miniOS>
+            <miniOS>16.0</miniOS>
             <maxiOS>27.x</maxiOS>
         </firmware>
     </compatibility>
