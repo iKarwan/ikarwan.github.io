@@ -37,12 +37,23 @@
       "imageURL": "https://ikghd.site/assets/ttkplus.png",
       "notify": true,
       "appID": "com.zhiliaoapp.musically"
+    },
+    {
+      "title": "WPKillerPlus 1.0 Released!",
+      "identifier": "wpkplus-1-0",
+      "caption": "Keep deleted messages, hide read receipts, save statuses, record calls and more.",
+      "date": "2026-12-30",
+      "tintColor": "25D366",
+      "imageURL": "https://ikghd.site/assets/wpkplus.png",
+      "notify": true,
+      "appID": "net.whatsapp.WhatsApp"
     }
   ],
   "featuredApps": [
     "com.google.ios.youtube",
     "com.burbn.instagram",
-    "com.zhiliaoapp.musically"
+    "com.zhiliaoapp.musically",
+    "net.whatsapp.WhatsApp"
   ],
   "apps": [
     {
@@ -225,6 +236,50 @@
           "NSPhotoLibraryAddUsageDescription": "To upload from or download to your device, allow access to your photos in your phone settings.",
           "NSPhotoLibraryUsageDescription": "To upload from or download to your device, allow access to your photos in your phone settings.",
           "NSUserTrackingUsageDescription": "This allows TikTok to provide you with a better ads experience."
+        }
+      }
+    },
+    {
+      "name": "WPKillerPlus",
+      "bundleIdentifier": "net.whatsapp.WhatsApp",
+      "developerName": "iKarwan",
+      "subtitle": "A whole new WhatsApp experience!",
+      "version": "26.49.75",
+      "versions": [
+        {
+          "version": "26.49.75",
+          "date": "2026-12-30",
+          "localizedDescription": "• Initial release: privacy controls, deleted/unsent message tools, status and View Once saving, call recording and more.",
+          "downloadURL": "https://ikghd.site/ipa/WhatsApp_26.49_WPKillerPlus_1.0.ipa",
+          "size": 201551070,
+          "minOSVersion": "15.5"
+        }
+      ],
+      "versionDate": "2026-12-30",
+      "downloadURL": "https://ikghd.site/ipa/WhatsApp_26.49_WPKillerPlus_1.0.ipa",
+      "localizedDescription": "To open settings, click on the gear on top left corner next ot 3 dot — or in oyu tab tap WPKPlus\n- Privacy\n• Hide read receipts (eye button to mark as seen)\n• Hide typing and recording status\n• Per-chat exceptions\n• View statuses without being marked as seen\n• Block screenshot detection\n• Hide message previews in notifications\n\nMessages\n• Keep deleted messages\n• Alerts when a message is unsent or edited\n• Edit history\n• Translate on send\n• Send audio and video files\n• Unlimited pinned chats\n\nMedia\n• Download statuses\n• Keep and save View Once media\n\nCalls\n• Call recording (both sides), manual or auto\n• Confirm before voice and video calls\n\nActivity & Notifications\n• Online/offline alerts and history for chosen contacts\n• Online list and online status\n• Real notifications for new messages\n• Run in background\n\nLocation\n• Fake location with saved places\n\nInterface & Tools\n• Confirm before sending messages and voice messages\n• Hide the Meta AI button\n• Hide tabs and choose the launch tab\n• Custom app icons\n• Open in WPKPlus Safari extension\n• iPadOS support.",
+      "iconURL": "https://repo.ikghd.me/assets/icons/me.ikghd.wpkplus.png",
+      "tintColor": "25d366",
+      "size": 201551070,
+      "screenshotURLs": [
+        "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/1.PNG",
+        "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/2.PNG",
+        "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/3.PNG",
+        "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/4.PNG",
+        "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/5.PNG"
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "aps-environment",
+          "com.apple.security.application-groups",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "WhatsApp uses your camera to take photos and record videos.",
+          "NSMicrophoneUsageDescription": "WhatsApp uses your microphone for voice messages and calls.",
+          "NSPhotoLibraryUsageDescription": "WhatsApp uses your photo library to share photos and videos.",
+          "NSPhotoLibraryAddUsageDescription": "WhatsApp saves media to your photo library."
         }
       }
     }

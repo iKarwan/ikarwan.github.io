@@ -1,0 +1,147 @@
+<package>
+   <id>me.ikghd.wpkplus</id>
+    <name>WPKillerPlus</name>
+    <version>1.0</version>
+    <compatibility>
+        <firmware>
+            <miniOS>15.1</miniOS>
+            <maxiOS>27.x</maxiOS>
+        </firmware>
+    </compatibility>
+
+    <rootless>
+      <rootless>Yes</rootless>
+    </rootless>
+
+    <jailbreak>
+      <jailbreak>Yes</jailbreak>
+    </jailbreak>
+
+    <jailed>
+      <jailed>Yes</jailed>
+    </jailed>
+
+    <version2>
+      <version2>1.0</version2>
+    </version2>
+
+    <appcomp>
+      <appcomp> v26.48 - v26.49.75</appcomp>
+    </appcomp>
+
+    <date>
+      <date>Dec 30, 2026</date>
+    </date>
+
+    <price>
+      <price>$3.99 USD</price>
+    </price>
+
+    <changelog>
+      <change>· Initial release.</change>
+    </changelog>
+
+    <descriptionlist>
+        <description>A whole new WhatsApp experience!</description>
+
+        <longdescription><![CDATA[
+            <br>
+
+            <br>In App Purchase: $3.99
+              <li>
+                  <a href="https://repo.ikghd.me/WPK_BUY">Buy a License</a>
+              </li>
+            <br>
+              <br><b>In-App Settings:</b>
+              <br>• To open settings, click on the gear on top left corner next ot 3 dot — or in oyu tab tap WPKPlus.
+            <br>
+            <br><b>Privacy:</b>
+            <br>• Hide read receipts (eye button to mark as seen)
+            <br>• Hide typing and recording status
+            <br>• Per-chat exceptions
+            <br>• View statuses without being marked as seen
+            <br>• Block screenshot detection
+            <br>• Hide message previews in notifications
+            <br>
+            <br><b>Messages:</b>
+            <br>• Keep deleted messages
+            <br>• Alerts when a message is unsent or edited
+            <br>• Edit history
+            <br>• Translate on send
+            <br>• Send audio and video files
+            <br>• Unlimited pinned chats
+            <br>
+            <br><b>Media:</b>
+            <br>• Download statuses
+            <br>• Keep and save View Once media
+            <br>
+            <br><b>Calls:</b>
+            <br>• Call recording (both sides), manual or auto
+            <br>• Confirm before voice and video calls
+            <br>
+            <br><b>Activity &amp; Notifications:</b>
+            <br>• Online/offline alerts and history for chosen contacts
+            <br>• Online list and online status
+            <br>• Real notifications for new messages
+            <br>• Run in background
+            <br>
+            <br><b>Location:</b>
+            <br>• Fake location with saved places
+            <br>
+            <br><b>Interface &amp; Tools:</b>
+            <br>• Confirm before sending messages and voice messages
+            <br>• Hide the Meta AI button
+            <br>• Hide tabs and choose the launch tab
+            <br>• Custom app icons
+            <br>• Open in WPKPlus Safari extension
+            <br>• iPadOS support
+            <br>
+            <br><br>
+
+            <br>IPA & TrollStore Version:
+            <li>
+                <a href="https://repo.ikghd.me/WPKPlus">Instructions from here...</a>
+            </li>
+            <br>
+                <br>· OR copy this source and add it to ur source list on Altstore, Esign etc..
+                <br>· <a href="https://therealfoxster.github.io/altsource-viewer/view/?source=https://repo.ikghd.me/repo.json">add source</a>
+            <br>
+
+            <br>Refund Policy:
+            <li>
+              <a href="https://ikghd.site/refund.html">Refund page</a>
+            </li>
+            <br>
+
+            <br>Subscription | Key & Devices:
+            <br>· subscription valid for (99 days).
+            <br>· The key is for 1 device and is transferable.
+            <br><br>
+
+            <br>Refer to the FAQ page for more info:
+            <li>
+                <a href="https://ikghd.site/faq.html">FAQ page</a>
+            </li>
+            <br>
+        ]]></longdescription>
+    </descriptionlist>
+
+    <screenshots>
+      <screenshot>
+          <image>1.PNG</image>
+      </screenshot>
+      <screenshot>
+          <image>2.PNG</image>
+      </screenshot>
+      <screenshot>
+          <image>3.PNG</image>
+      </screenshot>
+      <screenshot>
+          <image>4.PNG</image>
+      </screenshot>
+      <screenshot>
+          <image>5.PNG</image>
+      </screenshot>
+    </screenshots>
+
+</package>

@@ -1,0 +1,222 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://repo.ikghd.me/assets/banners/WPKBanner.PNG",
+  "tintColor": "#25D366",
+  "views": [
+    {
+      "itemCornerRadius": 8,
+      "itemSize": "{195, 385}",
+      "screenshots": [
+        {
+          "accessibilityText": "Screenshot",
+          "url": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/1.PNG",
+          "fullSizeURL": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/1.PNG"
+        },
+        {
+          "accessibilityText": "Screenshot",
+          "url": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/2.PNG",
+          "fullSizeURL": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/2.PNG"
+        },
+        {
+          "accessibilityText": "Screenshot",
+          "url": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/3.PNG",
+          "fullSizeURL": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/3.PNG"
+        },
+        {
+          "accessibilityText": "Screenshot",
+          "url": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/4.PNG",
+          "fullSizeURL": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/4.PNG"
+        },
+        {
+          "accessibilityText": "Screenshot",
+          "url": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/5.PNG",
+          "fullSizeURL": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/5.PNG"
+        }
+      ],
+      "ipad": {
+        "itemCornerRadius": 9,
+        "itemSize": "{320, 550.8266666666667}",
+        "screenshots": [
+          {
+            "accessibilityText": "Screenshot",
+            "url": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/1.PNG",
+            "fullSizeURL": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/1.PNG"
+          },
+          {
+            "accessibilityText": "Screenshot",
+            "url": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/2.PNG",
+            "fullSizeURL": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/2.PNG"
+          },
+          {
+            "accessibilityText": "Screenshot",
+            "url": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/3.PNG",
+            "fullSizeURL": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/3.PNG"
+          },
+          {
+            "accessibilityText": "Screenshot",
+            "url": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/4.PNG",
+            "fullSizeURL": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/4.PNG"
+          },
+          {
+            "accessibilityText": "Screenshot",
+            "url": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/5.PNG",
+            "fullSizeURL": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/5.PNG"
+          }
+        ],
+        "class": "DepictionScreenshotView"
+      },
+      "class": "DepictionScreenshotsView"
+    },
+    {
+      "title": "In App Purchase: $3.99",
+      "class": "DepictionHeaderView"
+    },
+    {
+      "class": "DepictionSeparatorView"
+    },
+    {
+      "title": "Buy a License",
+      "useBoldText": true,
+      "action": "https://repo.ikghd.me/WPK_BUY",
+      "class": "DepictionTableButtonView"
+    },
+    {
+      "title": "IPA & TrollStore Version:",
+      "useBoldText": true,
+      "action": "https://repo.ikghd.me/WPKPlus",
+      "class": "DepictionTableButtonView"
+    },
+    {
+      "title": "Sideloading:",
+      "useBoldText": true,
+      "action": "https://therealfoxster.github.io/altsource-viewer/view/?source=https://repo.ikghd.me/repo.json",
+      "class": "DepictionTableButtonView"
+    },
+    {
+      "class": "DepictionSeparatorView"
+    },
+    {
+      "title": "Features",
+      "class": "DepictionHeaderView"
+    },
+    {
+      "markdown": " To open settings, click on the gear on top left corner next ot 3 dot — or in oyu tab tap WPKPlus\n- **Privacy**\n- Hide read receipts (eye button to mark as seen)\n- Hide typing and recording status\n- Per-chat exceptions\n- View statuses without being marked as seen\n- Block screenshot detection\n- Hide message previews in notifications\n\n**Messages**\n- Keep deleted messages\n- Alerts when a message is unsent or edited\n- Edit history\n- Translate on send\n- Send audio and video files\n- Unlimited pinned chats\n\n**Media**\n- Download statuses\n- Keep and save View Once media\n\n**Calls**\n- Call recording (both sides), manual or auto\n- Confirm before voice and video calls\n\n**Activity & Notifications**\n- Online/offline alerts and history for chosen contacts\n- Online list and online status\n- Real notifications for new messages\n- Run in background\n\n**Location**\n- Fake location with saved places\n\n**Interface & Tools**\n- Confirm before sending messages and voice messages\n- Hide the Meta AI button\n- Hide tabs and choose the launch tab\n- Custom app icons\n- Open in WPKPlus Safari extension\n- iPadOS support_",
+      "title": "markdown-description",
+      "useBoldText": true,
+      "class": "DepictionMarkdownView",
+      "useBottomMargin": false
+    },
+    {
+      "class": "DepictionSeparatorView"
+    },
+    {
+      "title": "What's New",
+      "class": "DepictionHeaderView"
+    },
+    {
+      "markdown": "- Initial release.",
+      "title": "changelog",
+      "useBoldText": true,
+      "class": "DepictionMarkdownView",
+      "useBottomMargin": false
+    },
+    {
+      "class": "DepictionSeparatorView"
+    },
+    {
+      "title": "Information",
+      "class": "DepictionHeaderView"
+    },
+    {
+      "title": "Version",
+      "text": "1.0",
+      "class": "DepictionTableTextView"
+    },
+    {
+      "title": "Updated",
+      "text": "Dec 30, 2026",
+      "class": "DepictionTableTextView"
+    },
+    {
+      "title": "Price",
+      "text": "$3.99 USD",
+      "class": "DepictionTableTextView"
+    },
+    {
+      "title": "Subscription",
+      "text": "valid for (99 days)",
+      "class": "DepictionTableTextView"
+    },
+    {
+      "title": "Key & Devices",
+      "text": "1 key for 1 device",
+      "class": "DepictionTableTextView"
+    },
+    {
+      "title": "Transferable",
+      "text": "Yes",
+      "class": "DepictionTableTextView"
+    },
+    {
+      "title": "Jailbreak",
+      "text": "Yes",
+      "class": "DepictionTableTextView"
+    },
+    {
+      "title": "Jailed Support (iPA)",
+      "text": "Yes",
+      "class": "DepictionTableTextView"
+    },
+    {
+      "title": "Rootless Support",
+      "text": "Yes",
+      "class": "DepictionTableTextView"
+    },
+    {
+      "title": "app Compatibility",
+      "text": " v26.48 - v26.49.75",
+      "class": "DepictionTableTextView"
+    },
+    {
+      "title": "Compatibility",
+      "text": "iOS & iPadOS 15.1 - 27.x",
+      "class": "DepictionTableTextView"
+    },
+    {
+      "class": "DepictionSeparatorView"
+    },
+    {
+      "title": "Support",
+      "class": "DepictionHeaderView"
+    },
+    {
+      "title": "FAQ page",
+      "useBoldText": true,
+      "action": "https://ikghd.site/faq.html",
+      "class": "DepictionTableButtonView"
+    },
+    {
+      "title": "Via PayPal",
+      "useBoldText": true,
+      "action": "https://www.paypal.com/donate/?hosted_button_id=HG4NT5LFR29DW",
+      "class": "DepictionTableButtonView"
+    },
+    {
+      "title": "Follow @iKarwan",
+      "useBoldText": true,
+      "action": "https://twitter.com/ikg_hd",
+      "class": "DepictionTableButtonView"
+    },
+    {
+      "title": "YouTube Channel",
+      "useBoldText": true,
+      "action": "https://youtube.com/c/ikghd",
+      "class": "DepictionTableButtonView"
+    },
+    {
+      "spacing": 10,
+      "class": "DepictionSpacerView"
+    }
+  ],
+  "class": "DepictionStackView"
+}
