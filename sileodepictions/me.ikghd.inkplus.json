@@ -155,7 +155,7 @@
             },
 
             {
-                "markdown": "- Add ful HD qulity support 2k-4k if video supporting it\n- Fixes join live anonymously\n- Add long press on lives comments to show-hide comments\n- Local story seen out of expermint now fully stable\n- Local story seen, View stories without notifying the recipient or sending view activity to Instagram servers\n- make sure seen manually is enabled when u want to use local seen\n- Add compatibility for iG v456+\n- Fixes story icons on v450+\n- Grid mode may crashes in v450+\n- Updated base IPA to Instagram v459.0",
+                "markdown": "- Add Hide security alert update on older iOS versions\n- Add compatibility for iG v460+\n- Add ful HD qulity support 2k-4k if video supporting it\n- Fixes join live anonymously\n- Add long press on lives comments to show-hide comments\n- Local story seen out of expermint now fully stable\n- Local story seen, View stories without notifying the recipient or sending view activity to Instagram servers\n- make sure seen manually is enabled when u want to use local seen\n- Add compatibility for iG v456+\n- Fixes story icons on v450+\n- Grid mode may crashes in v450+\n- Updated base IPA to Instagram v459.0",
                 "title": "changelog",
                 "useBoldText": true,
                 "class": "DepictionMarkdownView",
@@ -172,12 +172,12 @@
             },
             {
                "title":"Version",
-               "text":"5.6.1",
+               "text":"5.6.2",
                "class":"DepictionTableTextView"
             },
             {
                 "title": "Updated",
-                "text": "Dec 24, 2026",
+                "text": "Dec 31, 2026",
                 "class": "DepictionTableTextView"
             },
             {

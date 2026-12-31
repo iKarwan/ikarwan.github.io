@@ -1,7 +1,7 @@
 <package>
    <id>me.ikghd.inkplus</id>
     <name>iNKillerPlus</name>
-    <version>5.6.1</version>
+    <version>5.6.2</version>
     <compatibility>
         <firmware>
             <miniOS>15.1</miniOS>
@@ -22,7 +22,7 @@
     </jailed>
 
     <version2>
-      <version2>5.6.1</version2>
+      <version2>5.6.2</version2>
     </version2>
 
     <appcomp>
@@ -30,7 +30,7 @@
     </appcomp>
 
     <date>
-      <date>Dec 25, 2026</date>
+      <date>Dec 31, 2026</date>
     </date>
 
     <price>
@@ -38,6 +38,8 @@
     </price>
 
     <changelog>
+      <change>· Add Hide security alert update on older iOS versions</change>
+      <change>· Add compatibility for iG v460+</change>
       <change>· Add ful HD qulity support 2k-4k if video supporting it</change>
       <change>·</change>
       <change>· Add long press on lives comments to show-hide comments</change>
@@ -51,7 +53,7 @@
       <change>· Fixes Grid mode may crashes in v450+</change>
       <change>· Other fixes &amp; improvements</change>
 
-      <change>· Updated base IPA to Instagram v459.1</change>
+      <change>· Updated base IPA to Instagram v460</change>
     </changelog>
 
 

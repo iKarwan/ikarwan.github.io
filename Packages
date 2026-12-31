@@ -18,6 +18,44 @@ SileoDepiction: https://repo.ikghd.me/sileodepictions/me.ikghd.inkplus.json
 Icon: https://repo.ikghd.me/assets/icons/me.ikghd.inkplus.png
 
 Package: me.ikghd.inkplus
+Version: 5.6.2
+Section: Tweaks
+Maintainer: iKarwan <ikghd3@gmail.com>
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
+Architecture: iphoneos-arm64
+Filename: ./debs/me.ikghd.inkplus_5.6.2_iphoneos-arm64.deb
+Size: 9432322
+Installed-Size: 26568
+MD5sum: b9d9933b02e0f8f96a30d9ec9f0ef806
+SHA1: de5a220c62ebe7827c7caf556880594b11ab77d0
+SHA256: 3de1c1f4382fb4751e8cf12ddc14db7f732c22ec773aaa5560c153a681313b2b
+Description: a whole new Instagram Experience!
+Name: iNKillerPlus
+Author: iKarwan <ikghd3@gmail.com>
+Depiction: https://repo.ikghd.me/depictions/?p=me.ikghd.inkplus
+SileoDepiction: https://repo.ikghd.me/sileodepictions/me.ikghd.inkplus.json
+Icon: https://repo.ikghd.me/assets/icons/me.ikghd.inkplus.png
+
+Package: me.ikghd.inkplus
+Version: 5.6.2
+Section: Tweaks
+Maintainer: iKarwan <ikghd3@gmail.com>
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
+Architecture: iphoneos-arm
+Filename: ./debs/me.ikghd.inkplus_5.6.2_iphoneos-arm.deb
+Size: 9423752
+Installed-Size: 26568
+MD5sum: 20ee2467e11f3414ceca8e2a7d3e5cfa
+SHA1: 81c3c60acfbaf8925bc38013e2289187947f7fc8
+SHA256: 8c59c5be273701cb50bd045cdadf908c1bfa48d76562339dcd360b0437fa0da2
+Description: a whole new Instagram Experience!
+Name: iNKillerPlus
+Author: iKarwan <ikghd3@gmail.com>
+Depiction: https://repo.ikghd.me/depictions/?p=me.ikghd.inkplus
+SileoDepiction: https://repo.ikghd.me/sileodepictions/me.ikghd.inkplus.json
+Icon: https://repo.ikghd.me/assets/icons/me.ikghd.inkplus.png
+
+Package: me.ikghd.inkplus
 Version: 5.6.1
 Section: Tweaks
 Maintainer: iKarwan <ikghd3@gmail.com>
@@ -29,6 +67,25 @@ Installed-Size: 26552
 MD5sum: 848a18f92c640dc9f9d0e9baef7eb73a
 SHA1: 5d373f5461e1bf8535e9c9050dc9a68eb210b88e
 SHA256: b01f9262381205ce5449e2b9e927513f93de0ca21005b744e89d6d98b1afaab4
+Description: a whole new Instagram Experience!
+Name: iNKillerPlus
+Author: iKarwan <ikghd3@gmail.com>
+Depiction: https://repo.ikghd.me/depictions/?p=me.ikghd.inkplus
+SileoDepiction: https://repo.ikghd.me/sileodepictions/me.ikghd.inkplus.json
+Icon: https://repo.ikghd.me/assets/icons/me.ikghd.inkplus.png
+
+Package: me.ikghd.inkplus
+Version: 5.6.2
+Section: Tweaks
+Maintainer: iKarwan <ikghd3@gmail.com>
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
+Architecture: iphoneos-arm64e
+Filename: ./debs/me.ikghd.inkplus_5.6.2_iphoneos-arm64e.deb
+Size: 9426618
+Installed-Size: 26568
+MD5sum: aa8ef0cbb4e95fc91add1ac496826632
+SHA1: d2a991d79739866327d14a8e84cd964739b666df
+SHA256: 3f2f34b9d5ae91b673606976a502efaadb3e09562813f1697514942ed492938f
 Description: a whole new Instagram Experience!
 Name: iNKillerPlus
 Author: iKarwan <ikghd3@gmail.com>
