@@ -114,7 +114,7 @@
       "class": "DepictionHeaderView"
     },
     {
-      "markdown": "- Initial release.",
+      "markdown": "- Add keep the Qr screen until linking the device.\n- Improvements",
       "title": "changelog",
       "useBoldText": true,
       "class": "DepictionMarkdownView",
@@ -129,12 +129,12 @@
     },
     {
       "title": "Version",
-      "text": "1.0",
+      "text": "1.1",
       "class": "DepictionTableTextView"
     },
     {
       "title": "Updated",
-      "text": "Dec 30, 2026",
+      "text": "Dec 31, 2026",
       "class": "DepictionTableTextView"
     },
     {

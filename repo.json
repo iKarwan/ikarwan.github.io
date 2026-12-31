@@ -39,7 +39,7 @@
       "appID": "com.zhiliaoapp.musically"
     },
     {
-      "title": "WPKillerPlus 1.0 Released!",
+      "title": "WPKillerPlus 1.1 Released!",
       "identifier": "wpkplus-1-0",
       "caption": "Keep deleted messages, hide read receipts, save statuses, record calls and more.",
       "date": "2026-12-30",
@@ -248,19 +248,19 @@
       "versions": [
         {
           "version": "26.49.75",
-          "date": "2026-12-30",
-          "localizedDescription": "• Initial release: privacy controls, deleted/unsent message tools, status and View Once saving, call recording and more.",
-          "downloadURL": "https://ikghd.site/ipa/WhatsApp_26.49_WPKillerPlus_1.0.ipa",
-          "size": 201551070,
+          "date": "2026-12-31",
+          "localizedDescription": "• Add keep the Qr screen until linking the device\n• Improvements\n• \n• Initial release: privacy controls, deleted/unsent message tools, status and View Once saving, call recording and more.",
+          "downloadURL": "https://ikghd.site/ipa/WhatsApp_26.49_WPKillerPlus_1.1.ipa",
+          "size": 189750225,
           "minOSVersion": "15.5"
         }
       ],
-      "versionDate": "2026-12-30",
-      "downloadURL": "https://ikghd.site/ipa/WhatsApp_26.49_WPKillerPlus_1.0.ipa",
-      "localizedDescription": "To open settings, click on the gear on top left corner next to 3 dot — or in you tab tap WPKPlus\n- Privacy\n• Hide read receipts (eye button to mark as seen)\n• Hide typing and recording status\n• Per-chat exceptions\n• View statuses without being marked as seen\n• Block screenshot detection\n• Hide message previews in notifications\n\nMessages\n• Keep deleted messages\n• Alerts when a message is unsent or edited\n• Edit history\n• Translate on send\n• Send audio and video files\n• Unlimited pinned chats\n\nMedia\n• Download statuses\n• Keep and save View Once media\n\nCalls\n• Call recording (both sides), manual or auto\n• Confirm before voice and video calls\n\nActivity & Notifications\n• Online/offline alerts and history for chosen contacts\n• Online list and online status\n• Real notifications for new messages\n• Run in background\n\nLocation\n• Fake location with saved places\n\nInterface & Tools\n• Confirm before sending messages and voice messages\n• Hide the Meta AI button\n• Hide tabs and choose the launch tab\n• Custom app icons\n• Open in WPKPlus Safari extension\n• iPadOS support.",
+      "versionDate": "2026-12-31",
+      "downloadURL": "https://ikghd.site/ipa/WhatsApp_26.49_WPKillerPlus_1.1.ipa",
+      "localizedDescription": "To open settings, click on the gear on top left corner next to 3 dot — or in you tab tap WPKPlus\n\n•- Privacy\n• Hide read receipts (eye button to mark as seen)\n• Hide typing and recording status\n• Per-chat exceptions\n• View statuses without being marked as seen\n• Block screenshot detection\n• Hide message previews in notifications\n\nMessages\n• Keep deleted messages\n• Alerts when a message is unsent or edited\n• Edit history\n• Translate on send\n• Send audio and video files\n• Unlimited pinned chats\n\nMedia\n• Download statuses\n• Keep and save View Once media\n\nCalls\n• Call recording (both sides), manual or auto\n• Confirm before voice and video calls\n\nActivity & Notifications\n• Online/offline alerts and history for chosen contacts\n• Online list and online status\n• Real notifications for new messages\n• Run in background\n\nLocation\n• Fake location with saved places\n\nInterface & Tools\n• Confirm before sending messages and voice messages\n• Hide the Meta AI button\n• Hide tabs and choose the launch tab\n• Custom app icons\n• Open in WPKPlus Safari extension\n• iPadOS support.",
       "iconURL": "https://repo.ikghd.me/assets/icons/me.ikghd.wpkplus.png",
       "tintColor": "25d366",
-      "size": 201551070,
+      "size": 189750225,
       "screenshotURLs": [
         "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/1.PNG",
         "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/2.PNG",
