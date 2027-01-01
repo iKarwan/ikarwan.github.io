@@ -40,8 +40,9 @@
     <changelog>
       <change>· Add keep the Qr screen until linking the device.</change>
       <change>· Add a dupicate iPA to install along with official appstore WhatsApp.</change>
-      <change>· Add online list user photo asn't show in previous version.</change>
+      <change>· Add online list user photo wasn't show in previous version.</change>
       <change>· Add online list to go to chat when tapped wasn't enabled in previous versions.</change>
+      <change>· Add online list now shows online offline without acitvity notificaions enabled to reduce notifications alert.</change>
       <change>· Other Improvemnets.</change>
     </changelog>
 

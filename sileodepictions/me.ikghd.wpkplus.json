@@ -114,7 +114,7 @@
       "class": "DepictionHeaderView"
     },
     {
-      "markdown": "- Add keep the Qr screen until linking the device.\n- Add a dupicate iPA to install along with official appstore WhatsApp\n- Add online list user photo asn't show in previous version\n- Add online list to go to chat when tapped wasn't enabled in previous versions\n- Other Improvemnets",
+      "markdown": "- Add keep the Qr screen until linking the device.\n- Add a dupicate iPA to install along with official appstore WhatsApp\n- Add online list user photo asn't show in previous version\n- Add online list to go to chat when tapped wasn't enabled in previous versions\n- Add online list now shows online offline without acitvity notificaions enabled to reduce notifications alert.\n- Other Improvemnets",
       "title": "changelog",
       "useBoldText": true,
       "class": "DepictionMarkdownView",

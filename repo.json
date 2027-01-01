@@ -249,7 +249,7 @@
         {
           "version": "26.49.75",
           "date": "2027-01-01",
-          "localizedDescription": "• Add keep the Qr screen until linking the device\n• Improvements\n• \n• Initial release: privacy controls, deleted/unsent message tools, status and View Once saving, call recording and more.",
+          "localizedDescription": "• Add keep the Qr screen until linking the device.\n- Add a dupicate iPA to install along with official appstore WhatsApp\n- Add online list user photo asn't show in previous version\n- Add online list to go to chat when tapped wasn't enabled in previous versions\n- Add online list now shows online offline without acitvity notificaions enabled to reduce notifications alert.\n- Other Improvemnets\n• v1.0\n• \n• Initial release: privacy controls, deleted/unsent message tools, status and View Once saving, call recording and more.",
           "downloadURL": "https://ikghd.site/ipa/WhatsApp_26.49_WPKillerPlus_1.2.ipa",
           "size": 189754133,
           "minOSVersion": "15.5"

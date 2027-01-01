@@ -172,12 +172,12 @@
             },
             {
                "title":"Version",
-               "text":"2.7",
+               "text":"2.7.2",
                "class":"DepictionTableTextView"
             },
             {
                 "title": "Updated",
-                "text": "Dec 22, 2026",
+                "text": "Jan 01, 2027",
                 "class": "DepictionTableTextView"
             },
             {

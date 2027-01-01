@@ -231,6 +231,44 @@ SileoDepiction: https://repo.ikghd.me/sileodepictions/me.ikghd.ttkplus.json
 Icon: https://repo.ikghd.me/assets/icons/me.ikghd.ttkplus.png
 
 Package: me.ikghd.ttkplus
+Version: 2.7.2
+Section: Tweaks
+Maintainer: iKarwan <ikghd3@gmail.com>
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
+Architecture: iphoneos-arm
+Filename: ./debs/me.ikghd.ttkplus_2.7.2_iphoneos-arm.deb
+Size: 9177494
+Installed-Size: 25464
+MD5sum: 9f2241178a095c8b45ba30a32cae9788
+SHA1: 127ff637d7205a12fc358f765ec26ab4152ca0ef
+SHA256: dea95b78b49631865cfa79580122f9d167acf5c641d10f8256fea18df108cdd8
+Description: a whole new TikTok Experience!
+Name: TTKillerPlus
+Author: iKarwan <ikghd3@gmail.com>
+Depiction: https://repo.ikghd.me/depictions/?p=me.ikghd.ttkplus
+SileoDepiction: https://repo.ikghd.me/sileodepictions/me.ikghd.ttkplus.json
+Icon: https://repo.ikghd.me/assets/icons/me.ikghd.ttkplus.png
+
+Package: me.ikghd.ttkplus
+Version: 2.7.2
+Section: Tweaks
+Maintainer: iKarwan <ikghd3@gmail.com>
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
+Architecture: iphoneos-arm64e
+Filename: ./debs/me.ikghd.ttkplus_2.7.2_iphoneos-arm64e.deb
+Size: 9176246
+Installed-Size: 25464
+MD5sum: 330a7d15f3842154a1d0a7a3fb280a14
+SHA1: 8d4ad662fdbbb607667d9b3b8cdf81e2a5ce813f
+SHA256: 037b812077c8bb6dbf271e6fce7f3fb05ff1470beb389875718cb25990f962fa
+Description: a whole new TikTok Experience!
+Name: TTKillerPlus
+Author: iKarwan <ikghd3@gmail.com>
+Depiction: https://repo.ikghd.me/depictions/?p=me.ikghd.ttkplus
+SileoDepiction: https://repo.ikghd.me/sileodepictions/me.ikghd.ttkplus.json
+Icon: https://repo.ikghd.me/assets/icons/me.ikghd.ttkplus.png
+
+Package: me.ikghd.ttkplus
 Version: 2.7
 Section: Tweaks
 Maintainer: iKarwan <ikghd3@gmail.com>
@@ -242,6 +280,25 @@ Installed-Size: 25452
 MD5sum: 9dc78a038686ba0aca109da8cb2895dc
 SHA1: 29893831d1c671d997503b989b093c324407d602
 SHA256: 7a6a77925812d92fb60588519b193f0e64dc1ea0f3934182058e9b81f36b498b
+Description: a whole new TikTok Experience!
+Name: TTKillerPlus
+Author: iKarwan <ikghd3@gmail.com>
+Depiction: https://repo.ikghd.me/depictions/?p=me.ikghd.ttkplus
+SileoDepiction: https://repo.ikghd.me/sileodepictions/me.ikghd.ttkplus.json
+Icon: https://repo.ikghd.me/assets/icons/me.ikghd.ttkplus.png
+
+Package: me.ikghd.ttkplus
+Version: 2.7.2
+Section: Tweaks
+Maintainer: iKarwan <ikghd3@gmail.com>
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
+Architecture: iphoneos-arm64
+Filename: ./debs/me.ikghd.ttkplus_2.7.2_iphoneos-arm64.deb
+Size: 9175404
+Installed-Size: 25464
+MD5sum: 14cbec4e5412639ba1f5cfa9f855db89
+SHA1: aa6c643f75c41ccc0b1b99d041cb08794003ceec
+SHA256: 427ed9a45063bea5e5aab85d974c2fe64e82f964566355ebc07f78290a2d82da
 Description: a whole new TikTok Experience!
 Name: TTKillerPlus
 Author: iKarwan <ikghd3@gmail.com>
@@ -332,11 +389,11 @@ Maintainer: iKarwan <ikghd3@gmail.com>
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
 Architecture: iphoneos-arm64
 Filename: ./debs/me.ikghd.wpkplus_1.2_iphoneos-arm64.deb
-Size: 349764
-Installed-Size: 1268
-MD5sum: 703499ca0e1a07dffb857438e789461b
-SHA1: 0a8efa6e4d24c861b9b52f679d8cf7bdbc2b644e
-SHA256: edc8745af7aff5697bdb35aa96b3f4f099f18827689d933a46f153609a5857f0
+Size: 355238
+Installed-Size: 1276
+MD5sum: 6c1d2d00dd3a1a011f39c3ec3466c087
+SHA1: 71836a65593e2646db09e9d94711fa9837590acc
+SHA256: c1b81a15ccf60cf65f3b6dc7cfc1102ace44ccd30141b2b29a7e6b124cb772ab
 Description: a whole new Instagram Experience!
 Name: WPKillerPlus
 Author: iKarwan <ikghd3@gmail.com>
@@ -370,11 +427,11 @@ Maintainer: iKarwan <ikghd3@gmail.com>
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
 Architecture: iphoneos-arm
 Filename: ./debs/me.ikghd.wpkplus_1.2_iphoneos-arm.deb
-Size: 349982
-Installed-Size: 1268
-MD5sum: a745f0057b24a7d3b6ccbd6d1f8b6baf
-SHA1: b30adcc22f134eaa3f18a557c86c0b4ab12cbd54
-SHA256: 9f59e8a9cc67e3e29335727b0cf1b9ebe94dd9ad906fc6d303908aac507ba853
+Size: 355260
+Installed-Size: 1276
+MD5sum: 1786804b102e3578cd29d0c03c710b8e
+SHA1: a0cb8e65bb2abfbb0cdd4c53ab5aab2d15b5c0d0
+SHA256: b4b8080118b779f81e24e1ce090f1460ce2d60d5ba77c0abb0c310cb0d6eac0b
 Description: a whole new Instagram Experience!
 Name: WPKillerPlus
 Author: iKarwan <ikghd3@gmail.com>
@@ -389,11 +446,11 @@ Maintainer: iKarwan <ikghd3@gmail.com>
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.1)
 Architecture: iphoneos-arm64e
 Filename: ./debs/me.ikghd.wpkplus_1.2_iphoneos-arm64e.deb
-Size: 348910
-Installed-Size: 1268
-MD5sum: 83755173956e4b2cd62f1f88c31257db
-SHA1: 2faaf605ba346e57377b146bd1cf1d811b6d406e
-SHA256: 76ff3d2a01d524a96d67c94e62faac15df1ef5f86a4a9f5b692e7c70836b78ae
+Size: 354244
+Installed-Size: 1276
+MD5sum: 0c016e8dd42577400ac80717e1f8a138
+SHA1: 5820cbcaa7922a330681b72d35b8d80977b23e40
+SHA256: 2fa736701c6def01eac8ef1987460638d0a2bcf5bb1e8cb7c14d88fcf75767c6
 Description: a whole new Instagram Experience!
 Name: WPKillerPlus
 Author: iKarwan <ikghd3@gmail.com>
