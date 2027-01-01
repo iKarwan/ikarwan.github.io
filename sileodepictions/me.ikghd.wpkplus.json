@@ -31,6 +31,11 @@
           "accessibilityText": "Screenshot",
           "url": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/5.PNG",
           "fullSizeURL": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/5.PNG"
+        },
+        {
+          "accessibilityText": "Screenshot",
+          "url": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/6.PNG",
+          "fullSizeURL": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/6.PNG"
         }
       ],
       "ipad": {
@@ -61,6 +66,11 @@
             "accessibilityText": "Screenshot",
             "url": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/5.PNG",
             "fullSizeURL": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/5.PNG"
+          },
+          {
+            "accessibilityText": "Screenshot",
+            "url": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/6.PNG",
+            "fullSizeURL": "https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/6.PNG"
           }
         ],
         "class": "DepictionScreenshotView"
